@@ -38,7 +38,8 @@ Date: 29-09-2026
 
 Note taker: Mia
 
-### Notes: 
+Notes: 
+
 **Branching / Git Workflow**
 * main branch contains the stable version of the project
 * One feature branch per task
@@ -62,7 +63,7 @@ Note taker: Mia
 **Documentation**
 * All documentation tasks have been assigned and are to be completed by Tuesday October 6
 
-### Action Items
+Action Items:
 *  Add explanations to the wiki for why each technology was chosen
 *  Review the user story document and leave comments
 *  Complete all Iteration 1 documentation tasks
