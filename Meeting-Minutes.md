@@ -50,9 +50,9 @@ Notes:
 **Tech Stack**
 * Frontend: TypeScript + React
 * Backend: Python + FastAPI
-* Looked at Django, Flask, and FastAPI and decided on FastAPI
+* Looked at Django, Flask, and FastAPI. Created a poll in "Discussions" to decide
 * Machine Learning: Scikit-learn
-* Database: PostgreSQL
+* Database: Looked into PostgreSQL, created a poll to decide between SQL/NoSQL
 * Testing: Pytest
 
 **User Stories & Features**
