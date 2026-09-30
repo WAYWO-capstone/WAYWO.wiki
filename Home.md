@@ -1,6 +1,6 @@
 Welcome to the WAYWO wiki!
 # Introduction
-WAYWO
+WAYWO is a project-centered platform for DIY makers that brings the entire project lifecycle into one place, from documenting progress and sharing resources to discussing challenges and creating reusable documentation once the project is complete.
 
 # Team Members
 | Name                 | GitHub Profile |
