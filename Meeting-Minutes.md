@@ -69,3 +69,34 @@ Action Items:
 *  Complete all Iteration 1 documentation tasks
 *  Set up the development environment and update the README
 *  Set up the frontend and add branch protection measures
+
+# Oct 4 - Stakeholder
+Date: 04-10-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |Y |
+| Manel       |Y |
+| Houda       |Y |
+| Victor      |N |
+| Lilia       |Y |
+| Stakeholder |Y |
+
+Note taker: Manel
+
+Notes: 
+- We walked through all the user stories with our PO to get feedback and approval
+    - All existing user stories got approved
+    - We also agreed with our PO to add the following:
+        - Users can access the platform without creating an account (guest users)
+        - Let users save projects as drafts before publishing them, with autosave so work isn’t lost
+        - Let users group saved projects into folders and them with a search bar
+        - Let users follow, save and enable notifications for a creator and/or a project
+- Steven showed and explained a diagram he made of how the platform’s components would be related (this is not a UI prototype; it is more of a conceptual diagram)
+<img width="735" height="586" alt="Screenshot 2026-10-04 at 10 45 26 PM" src="https://github.com/user-attachments/assets/c1380b59-2ff8-4348-b9d6-291b109b368f" />
+
+Action items: No new tasks discussed during this meeting
