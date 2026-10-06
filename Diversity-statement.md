@@ -1,1 +1,1 @@
-Describe how your system will deal with equity and diversity.
+The WAYWO Team believes that for great projects to thrive, the creators behind them need a supportive and inclusive environment. We are building our platform with a strong commitment to equity and diversity, ensuring that users from all walks of life have an equal opportunity to share, develop, and learn about each other’s projects without fear of discrimination.
