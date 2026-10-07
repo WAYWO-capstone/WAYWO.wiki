@@ -102,7 +102,7 @@ Notes:
 Action items: No new tasks discussed during this meeting
 
 # Template
-**Date:** 29-09-2026
+**Date:** 06-10-2026
 
 | Name        | Attendance? |
 | --------    | -------- |
@@ -159,7 +159,7 @@ The following updates were agreed on:
 ### ER Diagram
 - Alex will present the updated ER diagram for review.
 
-## Action Items
+Action Items
 - Divide Iteration 2 tasks within each sub-team based on deadlines.
 - Complete the agreed architecture diagram updates.
 - Prepare the post-with-comments and discussion-thread designs.
