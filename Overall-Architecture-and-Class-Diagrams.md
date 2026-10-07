@@ -80,4 +80,4 @@ Below is the visual model representing the primary domain entities, their attrib
 * **FeedItem**: An abstract base class for publishable user content (e.g., `Project` and `Update`) that supports child `Comment` threads.
 * **Project**: Core domain entity categorized under `Category` and `Tag`. Contains child `Update` items, `Resource` files, and automatically generated `ProjectDocumentation` composed of `DocumentationSection` entities.
 * **Social & Interaction**: Features include `Follow` relationships (user/project), organized `Folder` groups containing saved `Bookmark` entities, and `Notification` dispatches for activity updates.
-* **Moderation & Storage**: Users can submit a `Report` targeting `FeedItem` content for review[cite: 2]. File assets (`FileAsset`) manage uploaded media for resources and updates.
+* **Moderation & Storage**: Users can submit a `Report` targeting `FeedItem` content for review. File assets (`FileAsset`) manage uploaded media for resources and updates.
