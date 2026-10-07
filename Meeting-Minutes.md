@@ -160,7 +160,6 @@ The following updates were agreed on:
 - Alex will present the updated ER diagram for review.
 
 ## Action Items
-
 - Divide Iteration 2 tasks within each sub-team based on deadlines.
 - Complete the agreed architecture diagram updates.
 - Prepare the post-with-comments and discussion-thread designs.
