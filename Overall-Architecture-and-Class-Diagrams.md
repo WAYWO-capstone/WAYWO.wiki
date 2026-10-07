@@ -35,13 +35,13 @@ Modules are arranged in tiers. The diagram reads top to bottom, and **a module m
 ### Tier 4: Content support and safety
 | Module | Responsibility |
 |---|---|
-| **Knowledge** | Documentation and FAQ content. |
+| **Knowledge** | Reusable Knowledge. |
 | **Moderation** | User reports and takedowns. |
 
 ### Tier 3: Social
 | Module | Responsibility |
 |---|---|
-| **Social** | Follows, bookmarks, and folders. Bookmarks and folders apply to projects, so this module depends on Projects directly. |
+| **Social** | Follows, bookmarks, and folders. |
 
 ### Tier 2: Projects
 The largest module, organized into sub-modules for the concrete content types:
