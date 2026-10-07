@@ -86,5 +86,5 @@ Below is the visual model representing the primary domain entities, their attrib
 
 Below is the entity-relationship diagram which shows how entities relate to each other in the system/database.
 
-<img width="3506" height="3599" alt="ERDiagram" src="https://github.com/user-attachments/assets/c2f4c220-d754-41b9-a066-0d017f478ce1" />
+<img width="100%" height="100%" alt="ERDiagram" src="https://github.com/user-attachments/assets/c2f4c220-d754-41b9-a066-0d017f478ce1" />
 
