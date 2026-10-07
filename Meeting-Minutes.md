@@ -162,5 +162,4 @@ The following updates were agreed on:
 Action Items
 - Divide Iteration 2 tasks within each sub-team based on deadlines.
 - Complete the agreed architecture diagram updates.
-- Prepare the post-with-comments and discussion-thread designs.
 - Review the updated ER diagram.
