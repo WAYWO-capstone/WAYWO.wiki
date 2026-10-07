@@ -101,6 +101,7 @@ Notes:
 
 Action items: No new tasks discussed during this meeting
 
+# Oct 6 - All-team
 **Date:** 06-10-2026
 
 | Name        | Attendance? |
