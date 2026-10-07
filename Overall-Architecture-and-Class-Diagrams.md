@@ -81,3 +81,10 @@ Below is the visual model representing the primary domain entities, their attrib
 * **Project**: Core domain entity categorized under `Category` and `Tag`. Contains child `Update` items, `Resource` files, and automatically generated `ProjectDocumentation` composed of `DocumentationSection` entities.
 * **Social & Interaction**: Features include `Follow` relationships (user/project), organized `Folder` groups containing saved `Bookmark` entities, and `Notification` dispatches for activity updates.
 * **Moderation & Storage**: Users can submit a `Report` targeting `FeedItem` content for review. File assets (`FileAsset`) manage uploaded media for resources and updates.
+
+## ER Diagram
+
+Below is the entity-relationship diagram which shows how entities relate to each other in the system/database.
+
+<img width="3506" height="3599" alt="ERDiagram" src="https://github.com/user-attachments/assets/c2f4c220-d754-41b9-a066-0d017f478ce1" />
+
