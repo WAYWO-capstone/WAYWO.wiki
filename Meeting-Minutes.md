@@ -155,6 +155,7 @@ The following updates were agreed on:
 - Remove the `Discussion` module.
 - Move `Comments` into the `Project` module.
 - Update the project-user relationship based on the Product Owner's confirmation.
+- Projects module: we talked about showing submodules in the diagram
 
 ### ER Diagram
 - Alex will present the updated ER diagram for review.
