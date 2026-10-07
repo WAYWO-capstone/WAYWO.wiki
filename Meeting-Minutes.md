@@ -101,7 +101,6 @@ Notes:
 
 Action items: No new tasks discussed during this meeting
 
-# Template
 **Date:** 06-10-2026
 
 | Name        | Attendance? |
