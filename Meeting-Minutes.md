@@ -100,3 +100,68 @@ Notes:
 <img width="735" height="586" alt="Screenshot 2026-10-04 at 10 45 26 PM" src="https://github.com/user-attachments/assets/c1380b59-2ff8-4348-b9d6-291b109b368f" />
 
 Action items: No new tasks discussed during this meeting
+
+# Template
+**Date:** 29-09-2026
+
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |N |
+| Manel       |Y |
+| Houda       |Y |
+| Victor      |Y |
+| Lilia       |Y |
+| Stakeholder |Y |
+
+Note taker: Houda
+
+Notes:
+
+### Iteration 2 Planning
+- Reviewed outstanding tasks from the previous meeting.
+- Reviewed the GitHub issue workflow and project board, including priorities and deadlines.
+- Iteration 2 will focus on completing:
+  - Epic 1: Authentication
+  - Epic 2: Projects
+- Iteration 3 will be used to re-evaluate the Iteration 2 approach and begin Epic 3.
+
+### Sub-Team Assignments
+- **Nova Team:** Authentication
+- **Team 2:** Projects
+- Each sub-team will divide tasks based on deadlines through their group chats before their next meetings.
+
+### Designs
+- Designs should be shared with the Product Owner as soon as they are ready instead of waiting for the next stakeholder meeting.
+- Create:
+  - One design showing a post with comments.
+  - One design showing a discussion thread.
+
+### Domain Model
+- Victor made `Post` abstract and updated its name.
+- Quinton asked whether `Feed` should remain; the team agreed to keep it.
+- A one-to-many relationship between projects and users was discussed to support possible future collaboration.
+- Amal confirmed the relationship with the Product Owner.
+
+### Architecture Diagram
+The following updates were agreed on:
+- Make `Post` abstract and rename it to `Feed Item`.
+- Remove `Tutorial`.
+- `Feed Item` will compose `Comments`.
+- Remove the `Discussion` module.
+- Move `Comments` into the `Project` module.
+- Update the project-user relationship based on the Product Owner's confirmation.
+
+### ER Diagram
+- Alex will present the updated ER diagram for review.
+
+## Action Items
+
+- Divide Iteration 2 tasks within each sub-team based on deadlines.
+- Complete the agreed architecture diagram updates.
+- Prepare the post-with-comments and discussion-thread designs.
+- Review the updated ER diagram.
