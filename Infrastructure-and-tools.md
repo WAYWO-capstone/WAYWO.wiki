@@ -50,10 +50,24 @@ We chose Alembic to manage changes to our database structure
 * This makes it easier to keep the database structure up to date as the project changes
 * Alembic works well with SQLAlchemy and PostgreSQL, which are already part of our technology stack
 
-## Testing: Pytest
+## Testing
+### Pytest
 * Pytest provides a simple way to write and run automated tests in Python
 * It supports features such as fixtures that can help us test individual components of the backend
 * Automated testing will allow us to detect regressions and verify that new changes do not break existing functionality
+* Pytest will also be used to verify that generated documentation links to valid content from the correct project.
+
+### Vitest with React testing library
+* Vitest was chosen because it integrates well with our React and TypeScript frontend and provides a fast testing environment.
+* React Testing Library allows us to test components based on how users interact with them, such as filling out forms and submitting comments.
+* TypeScript type checking and Playwright end-to-end tests will help catch type errors and verify critical user flows.
+
+## Continuous Integration: GitHub Actions
+* GitHub Actions was chosen because it integrates with GitHub and can automatically run checks when changes are submitted.
+* The backend pipeline will run Ruff checks, database migrations, and Pytest, while the frontend pipeline will run ESLint, TypeScript type checking, Vitest, and a production build.
+* Automating these checks will help catch errors early and ensure changes are tested before being merged.
+
+
 
 
 
