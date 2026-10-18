@@ -81,10 +81,9 @@ Every pull request must be reviewed and approved before it gets merged into the 
 2. Reviewers should aim to provide a review within 48H to avoid development blocks.
 3. All requested changes and unresolved review comments must be resolved before the pull request is merged.
 4. If a new commit is pushed after the pull request has been approved, the approval is considered outdated and the pull request must be reviewed again before merging.
-5. A CODEOWNERS files will be used where appropriate to automatically request reviews from the team members who are familiar with the specific parts of the code.
-6. Large features should be split into smaller pull requests when possible, so they remain focused and clear.
-7. Work in progress can be opened as draft pull requests to get early feedback. Marked “Ready for review” once complete.
-8. A pull request template asks the author to fill in the following information:
+5. Large features should be split into smaller pull requests when possible, so they remain focused and clear.
+6. Work in progress can be opened as draft pull requests to get early feedback. Marked “Ready for review” once complete.
+7. A pull request template asks the author to fill in the following information:
    1. Summary of change
    2. Linked GitHub issue
    3. How the change was tested
