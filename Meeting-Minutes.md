@@ -164,3 +164,40 @@ Action Items
 - Divide Iteration 2 tasks within each sub-team based on deadlines.
 - Complete the agreed architecture diagram updates.
 - Review the updated ER diagram.
+
+# Oct 13 - All-team
+Date: 13-10-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |Y |
+| Manel       |Y |
+| Houda       |Y |
+| Victor      |Y |
+| Lilia       |Y |
+| Stakeholder |N/A |
+
+Note taker: Quinton
+
+Notes:
+### Team Organization
+- Alexandre joins team2
+- Add discussions channel in discord to notify members about GitHub Discussions
+Roadmap
+- Continue making it and stick to the deadlines.
+### Agile Planning
+- Moving forward, estimate effort in units of hours it will take to complete a task (do this by commenting under issue). 
+- Once completed, comment the actual time it took in units of hours.
+### Documentation
+- Update documentation and diagrams in Wiki when necessary. Might create a new subsection for changes made (TBD).
+CI/CD
+- Create coverage checking, run tests, add linter formatting (ASAP).
+
+Action items:
+- Create channel for discussions announcements
+- CI/CD set up
+- Regenerate logo
