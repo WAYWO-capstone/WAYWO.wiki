@@ -187,7 +187,7 @@ Notes:
 ### Team Organization
 - Alexandre joins team2
 - Add discussions channel in discord to notify members about GitHub Discussions
-Roadmap
+### Roadmap
 - Continue making it and stick to the deadlines.
 ### Agile Planning
 - Moving forward, estimate effort in units of hours it will take to complete a task (do this by commenting under issue). 
