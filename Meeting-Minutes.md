@@ -237,7 +237,7 @@ Notes:
         - Discussed possibility to have featured projects as a tab, it would be similar to the explore tab, but a more focused algorithm to have projects tailored to you. Solution: could be confusing to users and risk of duplication.
 
 # Oct 21 - All-team
-**Date:** 18-10-2026
+**Date:** 21-10-2026
 | Name        | Attendance? |
 | --------    | -------- |
 | Amal        |Y |
@@ -261,11 +261,8 @@ Notes:
     - Team Nova handles Team2 PR reviews + usability testing
     - Team2 will handle coding for Epic 3 + will have more in depth conversation on understanding of tasks
 - Clarified and explained how to link tasks and PRs properly. Also, showed a standard PR template to be adapted by the whole team
-- After comments/feedback from the team, we are going to use the old branching system that the team is used to:
-<img width="1226" height="999" alt="branch plan" src="https://github.com/user-attachments/assets/711b5fc7-3b9d-4b31-9231-52555a93b529" />
 - Create a standard structure for frontend files
+- After comments/feedback from the team, we are going to use the old branching system that the team is used to:
+<img width="500" height="500" alt="branch plan" src="https://github.com/user-attachments/assets/711b5fc7-3b9d-4b31-9231-52555a93b529" />
 
-Action items:
-- Create task to add structure to frontend files
-- Create task for usability testing
 
