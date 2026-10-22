@@ -201,3 +201,71 @@ Action items:
 - Create channel for discussions announcements
 - CI/CD set up
 - Regenerate logo
+
+# Oct 18 - Stakeholder
+**Date:** 18-10-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |Y |
+| Manel       |Y |
+| Houda       |Y |
+| Victor      |Y |
+| Lilia       |Y |
+| Alexandre   |N |
+| Stakeholder |Y |
+
+Note taker: Victor + Amal
+
+Notes: 
+- Discussed deployment plan. We are aiming for an alpha release, but there is openness to go further depending on how the release goes.
+- Clarity in the design could be improved
+   - Change contrast (color is not clear between background and sections)
+   - Toggle is ambiguous. Solution: add text or change the color to green
+   - Projects tabs needs to be clarified 
+   - Text size is small for people with bad vision. Solution: Accessibility mode? Website zoom %? Bigger font?
+   - Discussed other impairments (example blindness), but decided it is not our target audience.
+- Navigation/Flow of app
+   - Keeping track of which page you are on (especially if have multiple pages to complete one task) might be hard for less tech-literate people
+   - Top navigation bar current options not clear (projects, community, explore)
+        - Discussed relevancy of the community tab. Solution: not to keep
+        - Projects should be MY projects
+        - Discussed possibility to have featured projects as a tab, it would be similar to the explore tab, but a more focused algorithm to have projects tailored to you. Solution: could be confusing to users and risk of duplication.
+
+# Oct 18 - Stakeholder
+**Date:** 18-10-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |Y |
+| Manel       |N |
+| Houda       |Y |
+| Victor      |Y |
+| Lilia       |Y |
+| Alexandre   |Y |
+
+Note taker: Pamela + Amal
+
+Notes: 
+- Divided the rest of the tasks related to documentation and the wiki.
+- Discussed plan for iteration 3: 
+    - Slow down on programming, pivot towards testing and documentation a bit more.
+    - Team Nova handles Team2 PR reviews + usability testing
+    - Team2 will handle coding for Epic 3 + will have more in depth conversation on understanding of tasks
+- Clarified and explained how to link tasks and PRs properly. Also, showed a standard PR template to be adapted by the whole team
+- After comments/feedback from the team, we are going to use the old branching system that the team is used to:
+<img width="1226" height="999" alt="branch plan" src="https://github.com/user-attachments/assets/711b5fc7-3b9d-4b31-9231-52555a93b529" />
+- Create a standard structure for frontend files
+
+Action items:
+- Create task to add structure to frontend files
+- Create task for usability testing
+
