@@ -236,7 +236,7 @@ Notes:
         - Projects should be MY projects
         - Discussed possibility to have featured projects as a tab, it would be similar to the explore tab, but a more focused algorithm to have projects tailored to you. Solution: could be confusing to users and risk of duplication.
 
-# Oct 18 - Stakeholder
+# Oct 21 - All-team
 **Date:** 18-10-2026
 | Name        | Attendance? |
 | --------    | -------- |
