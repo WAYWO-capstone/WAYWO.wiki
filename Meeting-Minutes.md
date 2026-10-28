@@ -265,4 +265,37 @@ Notes:
 - After comments/feedback from the team, we are going to use the old branching system that the team is used to:
 <img width="500" height="500" alt="branch plan" src="https://github.com/user-attachments/assets/711b5fc7-3b9d-4b31-9231-52555a93b529" />
 
+# Oct 27 - All-team
+**Date:** 27-10-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y |
+| Mia         |Y |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      |Y |
+| Pamela      |Y |
+| Manel       |Y |
+| Houda       |Y |
+| Victor      |Y |
+| Lilia       |Y |
+| Alexandre   |Y |
 
+Note taker: Alex
+
+Notes:
+- Ensure we are not affected by recent Node.js vulnerability
+- Sprint-1 branch to be merged to main after meeting.
+- Convention for iteration branches will be to name them Iteration-# instead of Sprint-#. (View previous diagrams)
+- Duplicate issues and acceptance criteria were looked at by Team2. Need to be noted in Github.
+- Team2 will only be doing user story 15 and 18 this iteration since it’s not realistic to be done before iteration deadline. If ever we have good pace then go for other USs.
+- Team Nova: More discussion to be had on the usability testing tool.
+- Changes in project board: New column for acceptance tests. Be mindful of moving tasks to proper state!
+- Everyone must get screen recordings of user stories and add to acceptance test + US on GH. How to divide? (There are 11): Everyone pick one themselves by assigning Github tasks.
+- Reminder: add issue number to commit messages for github to link the two.
+- Team Nova will update Figma designs to match stakeholder feedback.
+- E2E testing: 
+    - Houda is spokesperson 
+    - Everyone needs to add to Github discussion on E2E testing to suggest tools and such.
+- How do we handle project update visibility: Victor suggested visibility of update is the same visibility as project. When publishing project, what happens to updates? We will start by just making all updates public at once if user selects the option to do so. He can also choose to make project public and some updates stay private. 
+- Ensure we respect everything regarding to the life-long learning email sent by the professor.
