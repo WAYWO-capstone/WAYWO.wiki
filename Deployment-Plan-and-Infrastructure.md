@@ -1,13 +1,13 @@
 Our deployment target for WAYWO is an alpha release for the stakeholder’s trusted clients. This release will allow users to test the application and provide feedback before further development. 
 
-### Release strategy
+## Release strategy
 The release will follow three stages:
 Stakeholder sign-offs: Demonstrate progress and obtain stakeholder feedback at agreed milestones.
 Family and friends: Allow a small group to try the application and provide feedback
 Alpha release: Release WAYWO to the stakeholder’s trusted clients for testing and feedback.
 Each stage will help identify issues and improvements before expanding access. Feedback and significant bugs will be documented and prioritized for future development. The team will verify that the application’s main features work as expected before proceeding to the next stage. 
 
-### Deployment record
+## Deployment record
 The deployment record will include the release date, version, deployed changes, known issues, and relevant stakeholder feedback. After the alpha release, the team will document recommended improvements and future deployment steps to support the stakeholder in continuing the project. 
 
 | Version | Date | Environment | Changes | Notes |
@@ -20,10 +20,10 @@ Environment: Where it was deployed (e.g., development, staging, or alpha).
 Changes: What features or fixes are included.
 Status / Notes: Whether deployment succeeded and any known issues.
 
-### Deployment diagram
+## Deployment diagram
 <img width="262" height="599" alt="image" src="https://github.com/user-attachments/assets/18c89b05-eb6b-440d-b2b0-96cb76ca6624" />
 
-### Infrastructure
+## Infrastructure
 WAYWO will use a client-server architecture with a separate frontend, backend, and database.
 * Frontend: React and TypeScript provide the user interface, accessed through a web browser.
 * Backend: Python and FastAPI handle application logic and API requests.
