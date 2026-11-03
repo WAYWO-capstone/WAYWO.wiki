@@ -29,8 +29,8 @@ WAYWO will use a client-server architecture with a separate frontend, backend, a
 * Backend: Python and FastAPI handle application logic and API requests.
 * Database: PostgreSQL stores application data, including projects and their associated information.
 * Hosting: The frontend and backend will need hosting services, and the database will need a hosted or otherwise accessible database environment for external alpha testers.
-* Security: HTTPS will protect data transmitted between the browser and backend. Access to the alpha release should be limited to the intended testers where practical, and database credentials should be stored securely.
+* Security: HTTPS will protect data transmitted between the browser and backend. Database credentials, JWT signing keys and Cloudflare R2 credentials will be stored securely using the hosting provider's environment variables or secret management, rather than being committed to the repository. Access to the alpha release will be limited to the intended testers where practical, with private projects and user-specific operations protected by server-side authentication and authorization checks. User passwords will be securely hashed using Argon2 and never stored in plain text.
 
-The team will select hosting services based on ease of deployment, cost, and the stakeholder’s ability to maintain the application after the capstone project. Render is one possible option for hosting the application and database, but it is not a requirement. The final infrastructure will be documented once the hosting approach is confirmed.
+The team will evaluate hosting options closer to the alpha release, taking into consideration factors such as cost, expected user traffic, scalability, and ease of deployment. Render is one potential option for hosting the application and database, but other services may be considered depending on the project's needs and budget. The final hosting approach and infrastructure will be documented once a decision has been made. Any hosting requirements beyond the alpha release will be evaluated separately depending on the project's future direction.
 
 
