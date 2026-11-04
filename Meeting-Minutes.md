@@ -299,3 +299,41 @@ Notes:
     - Everyone needs to add to Github discussion on E2E testing to suggest tools and such.
 - How do we handle project update visibility: Victor suggested visibility of update is the same visibility as project. When publishing project, what happens to updates? We will start by just making all updates public at once if user selects the option to do so. He can also choose to make project public and some updates stay private. 
 - Ensure we respect everything regarding to the life-long learning email sent by the professor.
+
+# Nov 3 - All-team
+
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y|
+| Mia         | Y|
+| Quinton     | Y |
+| Alex        | Y|
+| Steven      | Y|
+| Pamela      | Y|
+| Manel       | N|
+| Houda       | Y|
+| Victor      | Y|
+| Lilia       | Y|
+| Stakeholder | Y|
+
+Note taker: Lilia
+
+Notes:
+
+### GitHub related
+
+* Include the task number in each PR title (e.g. #201: Update profile editor) and reference the related issue in a the PR description (e.g. Related to #201, Closes #201).
+
+* Clean up your branches.
+
+### Acceptance tests and contributions
+
+* Add acceptance test proof by tomorrow night (November 4), before the PO meeting.
+
+* Add your contributions to the Iteration 3 sheet.
+
+### Team assignments and next steps
+
+* Amal will review progress and plan the next steps. In the meantime, Team Nova must finish usability testing and Team 2 must complete US15.
+
+* US20 is a duplicate, will be removed.
