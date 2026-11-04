@@ -301,6 +301,7 @@ Notes:
 - Ensure we respect everything regarding to the life-long learning email sent by the professor.
 
 # Nov 3 - All-team
+**Date:** 03-11-2026
 
 | Name        | Attendance? |
 | --------    | -------- |
