@@ -338,3 +338,55 @@ Notes:
 * Amal will review progress and plan the next steps. In the meantime, Team Nova must finish usability testing and Team 2 must complete US15.
 
 * US20 is a duplicate, will be removed.
+
+# Nov 4 - Stakeholder
+Date: 04-11-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |N |
+| Mia         |N |
+| Quinton     |Y |
+| Alex        |Y |
+| Steven      | Y|
+| Pamela      | N|
+| Manel       | Y|
+| Houda       | N|
+| Victor      | Y|
+| Lilia       | N|
+| Stakeholder | Y|
+
+Note taker: Manel
+
+Notes:
+- Went through completed US acceptance tests. All of them got approved, except the following which got partially approved:
+  - AT 2.14
+    - Partially accepted because the stakeholder suggested having a cancel button that also removes auto saved changes
+  - AT 2.13
+    - Partially accepted because we have a bug regarding the acceptance criteria “Maker can publish the draft when it is ready”
+  - AT 2.11
+    - Partially accepted because we agreed with the stakeholder that we would find a way to make it clearer to users what the difference between draft, active and completed is. 
+    - Another question got raised: should we be able to edit a completed project? (will discuss during all-team meeting)
+  - AT 1.6
+    - Partially accepted because we still need to satisfy the acceptance criteria “User can see which creators they are following”
+  - AT 2.12
+    - Partially accepted because we were wondering if the date format should change for project updates; if we should use absolute date or relative date. We talked about two options that we will further discuss during our next all-team meeting:
+      - Option 1: For recent project updates (ex: less than a week ago), we’d have relative dates and for older project updates (ex: more than a week ago), we’d have absolute date
+      - Option 2: Always have relative date, and when hovering over it, we’d get the absolute date (like on Github)
+- While going over AT 2.8, the question of categories and tags got raised; do we really need categories? (will discuss during next all-team meeting)
+- The stakeholder asked us to add a “Forgot password” functionality 
+- The stakeholder suggested to put the logo instead of “WAYWO” in the login page 
+  - We agreed on making a design following her suggestion, and decide which looks better
+- For US 20, the team still needs some confirmations, so we will discuss it during the next all-team meeting and then ask the stakeholder for feedback
+- Showed the stakeholder 2 design options: (1) platform has a home page and a explore/feed page and (2) platform doesn’t have a home page 
+  - She agreed that the homepage was good, but that for guest users, WAYWO should open onto the explore page instead of home page
+
+Action items: 
+
+Here is what we need to discuss during our next all-team meeting (w.r.t. this meeting):
+- Should we have a cancel button that removes auto-saved changes as well?
+- How can we make it clearer to users what the difference between draft, completed and active is?
+- Should we allow users to edit a completed project?
+- Which date format should we use for project updates (relative or absolute)? Need to discuss the two options options brought up during today's meeting
+- Do we actually need categories? Or are tags enough?
+- Should we put the logo instead of "WAYWO" in the login page
+- Go over US 20 to make sure we are all on the same page 
