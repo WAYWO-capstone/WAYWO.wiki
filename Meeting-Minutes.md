@@ -383,10 +383,10 @@ Notes:
 Action items: 
 
 Here is what we need to discuss during our next all-team meeting (w.r.t. this meeting):
-- Should we have a cancel button that removes auto-saved changes as well?
-- How can we make it clearer to users what the difference between draft, completed and active is?
-- Should we allow users to edit a completed project?
-- Which date format should we use for project updates (relative or absolute)? Need to discuss the two options options brought up during today's meeting
-- Do we actually need categories? Or are tags enough?
-- Should we put the logo instead of "WAYWO" in the login page
+- Should we have a cancel button that removes auto-saved changes as well? => Created bug [#256](https://github.com/WAYWO-capstone/WAYWO/issues/256)
+- How can we make it clearer to users what the difference between draft, completed and active is? => Created bug [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258)
+- Should we allow users to edit a completed project? => Created bug [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258)
+- Which date format should we use for project updates (relative or absolute)? Need to discuss the two options options brought up during today's meeting => will be handled in the usability test
+- Do we actually need categories? Or are tags enough? => taken care of in bug [#246](https://github.com/WAYWO-capstone/WAYWO/issues/246)
+- Should we put the logo instead of "WAYWO" in the login page => Created bug [#259](https://github.com/WAYWO-capstone/WAYWO/issues/259)
 - Go over US 20 to make sure we are all on the same page 
