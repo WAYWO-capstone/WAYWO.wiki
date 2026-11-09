@@ -12,9 +12,7 @@
 
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
-| [US1.1](#) | [User story description] | 5 | Completed |
-| [US1.2](#) | [User story description] | 3 | In Progress |
-| [US1.3](#) | [User story description] | 2 | Pushed Back |
+| N/A |  | | |
 | **Total** | | **10** | |
 
 **Project Velocity after Iteration 1:**
