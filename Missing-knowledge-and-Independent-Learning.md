@@ -1,5 +1,5 @@
 # The knowledge we were missing
-None of us had built file uploads for a web application before, and we were missing knowledge in three areas: 
+A few of us hadn't built file uploads for a web application before, and we were missing knowledge in three areas: 
 
 
 - **Where files should live.** Our first instinct was to keep images close to our data, but we didn’t know how object storage works or why it’s the usual choice. Object storage (S3, Cloudflare R2) keeps files as objects identified by keys in a bucket, outside the database. The database stores only a link, and browsers download the image directly from the storage provider instead of through our API. We also didn’t know that R2 implements the S3 API, which means it can be used through AWS’s own boto3 library, or that R2 charges no egress fees. That second point matters for our platform which will require storing a lot of image and video media.
