@@ -170,10 +170,12 @@
 
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
-| | | | |
-| | | | |
-| | | | |
-| **Total** | | **0** | |
+| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress |
+| [US19](https://github.com/WAYWO-capstone/WAYWO/issues/143) | As a maker, I want to document problems and solutions encountered during my project so that others can learn from my experience. | 10 | In Progress |
+| [US20](https://github.com/WAYWO-capstone/WAYWO/issues/176) | As a user, I want to view a project's updates in chronological order so that I can follow how the project evolved. | 4 | In Progress |
+| [US26](https://github.com/WAYWO-capstone/WAYWO/issues/220) | As a maker, I want to upload project files so that I can share resources needed to understand or reproduce my project. | 12 | In Progress |
+| **Total** | | **22** | |
+
 
 **Project Velocity after Iteration 4:**
 
