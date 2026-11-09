@@ -62,10 +62,10 @@
 
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
-| | | | |
-| | | | |
-| | | | |
-| **Total** | | **0** | |
+| [US1](#https://github.com/WAYWO-capstone/WAYWO/issues/5) | [As a user, I want to create an account so that I can use WAYWO.] | 8 | Completed |
+| [US2](#https://github.com/WAYWO-capstone/WAYWO/issues/6) | [User story description] | 3 | In Progress |
+| [US3](#https://github.com/WAYWO-capstone/WAYWO/issues/7) | [User story description] | 2 | Pushed Back |
+| **Total** | | **10** | |
 
 **Project Velocity after Iteration 2:**
 
