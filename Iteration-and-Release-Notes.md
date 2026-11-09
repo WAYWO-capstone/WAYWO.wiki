@@ -6,22 +6,24 @@
 
 **Iteration Focus:**
 
-[Brief description of the iteration's main objectives]
+This iteration focused on setting up the codebase environment as well as complete any necessary documentation. 
 
 **User Stories and Completion:**
 
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
-| N/A |  | | |
-| **Total** | | **10** | |
+| N/A | N/A | N/A | N/A |
+| **Total** | | **N/A** | |
 
 **Project Velocity after Iteration 1:**
 
-[XX] USP/Iteration
+As these tasks related mostly to technical setup and documentation, no story points were assigned. Thus, no velocity can be calculated.
 
 **Deferred Work:**
+No tasks were deferred to the next iteration.
 
 **Additional Work:**
+No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
 
@@ -74,15 +76,17 @@
 | [US12](https://github.com/WAYWO-capstone/WAYWO/issues/16) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 6 | Completed |
 | [US13](https://github.com/WAYWO-capstone/WAYWO/issues/17) | As a maker, I want to save my project as a draft so that I can work on it before making it publicly available. | 5 | Completed |
 | [US14](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a maker, I want my draft project to automatically save my changes so that I do not lose my work. | 5 | Completed |
-| **Total** | | **10** | |
+| **Total** | | **85** | |
 
 **Project Velocity after Iteration 2:**
 
-[XX] USP/Iteration
+[85] USP/Iteration
 
 **Deferred Work:**
+No tasks were deferred to the next iteration.
 
 **Additional Work:**
+No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
 
