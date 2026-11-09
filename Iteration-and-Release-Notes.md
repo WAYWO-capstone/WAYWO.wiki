@@ -121,10 +121,9 @@
 
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
-| | | | |
-| | | | |
-| | | | |
-| **Total** | | **0** | |
+| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress |
+| [US17](https://github.com/WAYWO-capstone/WAYWO/issues/134) | As a maker, I want to edit or delete my updates so that I can correct or update information. | 10 | Completed |
+| **Total** | | **22** | |
 
 **Project Velocity after Iteration 3:**
 
