@@ -10,19 +10,18 @@ This iteration focused on setting up the codebase environment as well as complet
 
 **User Stories and Completion:**
 
-| Story ID | Name | Planned USP | Status |
-| :---: | :--- | :---: | :---: |
-| N/A | N/A | N/A | N/A |
-| **Total** | | **N/A** | |
+N/A
 
 **Project Velocity after Iteration 1:**
 
 As these tasks related mostly to technical setup and documentation, no story points were assigned. Thus, no velocity can be calculated.
 
 **Deferred Work:**
+
 No tasks were deferred to the next iteration.
 
 **Additional Work:**
+
 No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
@@ -58,6 +57,8 @@ No additional tasks were added during this iteration.
 
 **Iteration Focus:**
 
+This iteration focused on completing the authentication and project modules, namely, Epic 1 and Epic 2.
+
 **User Stories and Completion:**
 
 | Story ID | Name | Planned USP | Status |
@@ -83,9 +84,11 @@ No additional tasks were added during this iteration.
 [85] USP/Iteration
 
 **Deferred Work:**
+
 No tasks were deferred to the next iteration.
 
 **Additional Work:**
+
 No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
@@ -120,6 +123,8 @@ No additional tasks were added during this iteration.
 ### Velocity and Contractor Estimate
 
 **Iteration Focus:**
+
+This iteration focused on making progress on the documentation module, namely, Epic 3.
 
 **User Stories and Completion:**
 
