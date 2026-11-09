@@ -63,8 +63,8 @@
 | Story ID | Name | Planned USP | Status |
 | :---: | :--- | :---: | :---: |
 | [US1](https://github.com/WAYWO-capstone/WAYWO/issues/5) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed |
-| [US2](#https://github.com/WAYWO-capstone/WAYWO/issues/6) | As a user, I want to log in and log out so that my account and projects are secure. | 8 | Completed |
-| [US3](#https://github.com/WAYWO-capstone/WAYWO/issues/7) | As a user, I want to manage my profile so that other makers can learn more about me. | 8 | Completed |
+| [US2](https://github.com/WAYWO-capstone/WAYWO/issues/6) | As a user, I want to log in and log out so that my account and projects are secure. | 8 | Completed |
+| [US3](https://github.com/WAYWO-capstone/WAYWO/issues/7) | As a user, I want to manage my profile so that other makers can learn more about me. | 8 | Completed |
 | [US4](https://github.com/WAYWO-capstone/WAYWO/issues/8) | As a user, I want to view another user's profile so that I can discover their projects and interests. | 5 | Completed |
 | [US5](https://github.com/WAYWO-capstone/WAYWO/issues/9) | As a guest user, I want to view projects without creating an account so that I can explore WAYWO before deciding to register. | 3 | Completed |
 | [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Completed |
@@ -76,8 +76,6 @@
 | [US12](https://github.com/WAYWO-capstone/WAYWO/issues/16) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 6 | Completed |
 | [US13](https://github.com/WAYWO-capstone/WAYWO/issues/17) | As a maker, I want to save my project as a draft so that I can work on it before making it publicly available. | 5 | Completed |
 | [US14](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a maker, I want my draft project to automatically save my changes so that I do not lose my work. | 5 | Completed |
-
-
 | **Total** | | **10** | |
 
 **Project Velocity after Iteration 2:**
