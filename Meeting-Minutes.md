@@ -335,9 +335,12 @@ Notes:
 
 ### Team assignments and next steps
 
-* Amal will review progress and plan the next steps. In the meantime, Team Nova must finish usability testing and Team 2 must complete US15.
+* Team 2 must complete US15 as well as work on US19 and bugs.
 
-* US20 is a duplicate, will be removed.
+* Team Nova must finish usability testing and work on US 16.
+
+* Amal will review progress and plan the next steps.
+
 
 # Nov 4 - Stakeholder
 Date: 04-11-2026
