@@ -185,6 +185,8 @@ No additional tasks were added during this iteration.
 
 **Iteration Focus:**
 
+This iteration focused on expanding project documentation and resource capabilities, allowing makers to provide more detailed insights into their projects through progress updates, problem-and-solution documentation, and file uploads. Additionally, efforts were dedicated to improving application stability and reliability by identifying and resolving existing bugs.
+
 **User Stories and Completion:**
 
 | Story ID | Name | Planned USP | Status |
@@ -206,6 +208,17 @@ No additional tasks were added during this iteration.
 **Deferred Work:**
 
 **Additional Work:**
+
+The following bugs were identified and fixed.
+
+| Bug Title |
+| :--- |
+| [Categories Input in Create Project](https://github.com/WAYWO-capstone/WAYWO/issues/246) |
+| [Tabs in Navigation Bar](https://github.com/WAYWO-capstone/WAYWO/issues/245) |
+| ['Publish' button disappears when 'Create project' form autosaves](https://github.com/WAYWO-capstone/WAYWO/issues/247) |
+| [Navigation tabs should match decided structure](https://github.com/WAYWO-capstone/WAYWO/issues/254) |
+| [Cancel button should discard autosaved changes](https://github.com/WAYWO-capstone/WAYWO/issues/256) |
+| **Total: [] bugs fixed** |
 
 **Contractor Estimation:**
 
