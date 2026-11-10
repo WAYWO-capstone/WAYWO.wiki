@@ -81,7 +81,10 @@ This iteration focused on completing the authentication and project modules, nam
 
 **Project Velocity after Iteration 2:**
 
-[85] USP/Iteration
+| Metric | Value |
+| :--- | :---: |
+| **Completed USP** | **85 USP** |
+| **Velocity** | **85 USP/Iteration** |
 
 **Deferred Work:**
 
@@ -136,11 +139,18 @@ This iteration focused on making progress on the documentation module, namely, E
 
 **Project Velocity after Iteration 3:**
 
-[XX] USP/Iteration
+| Metric | Value |
+| :--- | :---: |
+| **Completed USP** | **17 USP** |
+| **Velocity** | **51 USP/Iteration** |
 
 **Deferred Work:**
 
+Part of US15 was pushed to next iteration due to an unforeseen reduction in team capacity following an unexpected team member departure. As the departing member was assigned to this work, additional time was required to redistribute responsibilities and adjust the team's workload.
+
 **Additional Work:**
+
+No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
 
@@ -183,12 +193,15 @@ This iteration focused on making progress on the documentation module, namely, E
 | [US19](https://github.com/WAYWO-capstone/WAYWO/issues/143) | As a maker, I want to document problems and solutions encountered during my project so that others can learn from my experience. | 10 | In Progress |
 | [US20](https://github.com/WAYWO-capstone/WAYWO/issues/176) | As a user, I want to view a project's updates in chronological order so that I can follow how the project evolved. | 4 | In Progress |
 | [US26](https://github.com/WAYWO-capstone/WAYWO/issues/220) | As a maker, I want to upload project files so that I can share resources needed to understand or reproduce my project. | 12 | In Progress |
-| **Total** | | **22** | |
+| **Total** | | **38** | |
 
 
 **Project Velocity after Iteration 4:**
 
-[XX] USP/Iteration
+| Metric | Value |
+| :--- | :---: |
+| **Completed USP** | **[] USP** |
+| **Velocity** | **[] USP/Iteration** |
 
 **Deferred Work:**
 
