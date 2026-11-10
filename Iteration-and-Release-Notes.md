@@ -1,3 +1,11 @@
+# Velocity and Contractor Estimation
+
+> **Contractor Estimation Methodology:** Contractor estimates are calculated by multiplying the total estimated development hours for an iteration by a fixed hourly contractor rate of **$75 CAD/hour**. Since actual hours worked are not tracked, calculations are based on the ideal hours estimated for each task. This rate is used consistently across all iterations and releases to ensure comparable estimates. The selected rate is a hypothetical benchmark informed by software development contractor rates in Montreal. These figures represent estimated contractor costs rather than actual expenses, as this is an unpaid university project.
+
+**Estimated Contractor Cost = Total Estimated Hours × $75 CAD/hour**
+
+---
+
 # Release 1
 
 ## Iteration 1
