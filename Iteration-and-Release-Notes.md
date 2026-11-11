@@ -34,6 +34,8 @@ No additional tasks were added during this iteration.
 
 **Contractor Estimation:**
 
+No ideal time was estimated this iteration. Therefore, contractor estimation cannot be calculated.
+
 ### Retrospective
 
 #### What Went Well?
