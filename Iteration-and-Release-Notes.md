@@ -50,16 +50,16 @@ No ideal time was estimated this iteration. Therefore, contractor estimation can
 
 | Person | Contribution |
 | --- | --- |
-| Amal | |
-| Manel | |
-| Victor | |
-| Mia | |
-| Pamela | |
-| Quinton | |
-| Alex | |
-| Houda | |
-| Lilia | |
-| Steven | |
+| Amal | I focused on both the technical setup and the overall organization of the WAYWO project. I set up the backend development environment. I also planned the next iteration while briefly helping with the domain model and writing the naming conventions section in the wiki. |
+| Manel | For the first iteration, I worked on the domain model with Victor. |
+| Victor | I worked on designing the domain model and the architecture diagram. |
+| Mia | For this iteration, I worked on infrastructure and tools and the legal and ethical issues. |
+| Pamela | For the first iteration I worked on risks with Lilia and on testing plan and continuous integration with Alexandre. |
+| Quinton | I worked on the architecture diagram. |
+| Alex | During this iteration I made the ER diagram and worked on the wiki’s “Testing Plan and Continuous Integration” with Pamela. |
+| Houda | For the first iteration, I worked on the creation of personas with Lilia, which includes the student with a limited budget, the content creator, and the technology expert who is hard of hearing. |
+| Lilia | For the first iteration, I worked on personas with Houda and risks with Pamela. |
+| Steven | For the first iteration, I worked on setting up the frontend environment, and wrote our diversity statement. |
 
 ---
 
@@ -129,16 +129,19 @@ No additional tasks were added during this iteration.
 
 | Person | Contribution |
 | --- | --- |
-| Amal | |
-| Manel | |
-| Victor | |
-| Mia | |
-| Pamela | |
-| Quinton | |
-| Alex | |
-| Houda | |
-| Lilia | |
-| Steven | |
+| Amal | This sprint, I worked on the authentication feature with Manel by creating the user model and establishing the database connection. I also helped implement continuous integration testing. In addition, I helped organize the iteration by dividing tasks and establishing priorities, planned Iteration 3, and maintained the project’s organization across the GitHub Project board, Google Drive, and wiki. Finally, I developed a script to automate the creation of GitHub issues, including user stories and tasks, based on provided specifications. |
+| Manel | For the second iteration, I worked on the backend side of Epic 1 (authentication) with Amal. I covered registration, login and token refresh; reading and updating a profile; following and unfollowing a creator; and uploading and deleting a profile picture. |
+| Victor | This iteration I worked on in the UI design for deleting a project, and for the history/update display. I also implemented the history/update display in the front-end and had to modify and adjust some features in the backend to adequately implement the front-end. |
+| Mia | This iteration, I designed the project creation form and individual project view on Figma. I implemented these pages along with the status selector in the frontend. I also created a temporary setup for the ‘Projects’ tab page to allow users to view their published and draft projects. |
+| Pamela | For the second iteration, I worked on implementing backend endpoints. That is, an endpoint to update the core information of a project, one to save a project and another to autosave a project as well. I also worked on status related endpoints, such as an endpoint to publish a project (from draft to active), an endpoint to unpublish a project (from active to draft) and a general status endpoint (to change from active to complete OR complete to active). Overall, I worked on implementing these 6 endpoints along with their associated tests. |
+| Quinton | I worked on restructuring the backend folders to align with our modular architecture. I then worked on creating the project and update models, along with the endpoints to create a project and fetch history of updates. Wrote unit tests to cover these additions. |
+| Alex | For this iteration, I worked on the frontend for managing projects. I designed and implemented the edit project page which lets the owner of a project update the title, summary, description, category and tags. It uses the same fields as the creation form. I also implemented the UI for project deletion, which is a confirmation that requires the user to type out the exact name of the project to confirm. Moreover, I had the task to connect the status selector to the backend but it was already half working so I fixed its issues and made little improvements like closing the combo box on clicking outside and made error messages more descriptive, as well as ensuring the UI is updated properly after the update request is made to the backend. Lastly, I implemented autosave for editing project drafts which saves changes made by a user shortly after he stops typing. |
+| Houda | For the second iteration, I created the project logo and the base design in Figma. I first created version 1 with Palette 1, then improved the design based on the team’s feedback and with Palette 2. I also designed the registration, login, and notification preferences pages.
+For frontend development, I implemented the login UI and the logout. I also added a reusable input component so our UI remains consistent.
+I also reviewed and approved 5 PRs. I left comments when changes were necessary.
+Overall, I completed 5 GitHub issues in addition to the logo and the two versions of the base design. |
+| Lilia | For the 2nd iteration, I designed the public profile page and the account profile page in Figma and implemented both in the frontend. I also worked on the backend endpoints for changing email addresses and passwords and fully implement the frontend for profile editing. |
+| Steven | For the second iteration, I reviewed a few designs, helped setup the CI flow, and integrated the registration on the frontend. |
 
 ---
 
@@ -195,16 +198,16 @@ No additional tasks were added during this iteration.
 
 | Person | Contribution |
 | --- | --- |
-| Amal | |
-| Manel | |
-| Victor | |
-| Mia | |
-| Pamela | |
-| Quinton | |
-| Alex | |
-| Houda | |
-| Lilia | |
-| Steven | |
+| Amal | I created a plan for iteration 4, 5, and 6. This includes user stories, E2E testing, and deployment). I cleaned up our documentation and admin structure. I also worked on research for usability testing. |
+| Manel | For this iteration, I worked on research for usability testing. I also worked on acceptance testing. |
+| Victor | For this iteration, I worked on refactoring and organizing the old front-end API file into multiple files organized by domain structure. I also implemented a way to synchronize the backend api’s (openAPI) to the front-end to generate Models. Added OpenApi-fetch and adapted the existing handwritten API calls to OpenApi-fetch clients. I also contributed to the UI edit update frame and added a GitHub action workflow to label PRs and a CI workflow to ensure the API model is correctly generated. |
+| Mia | This iteration, I designed the form to create a new project update, error/success states for this form and the create project form, the expanded view of individual updates on the project page, and finally the update preview layout and actions to return to editing or proceed to publishing. |
+| Pamela | For the third iteration, I primarily work on the backend. I implemented an endpoint to edit a project's update fields. I also implemented an endpoint to delete a project’s update. |
+| Quinton | Worked on setting up the Updates API. Namely, adding an endpoint that creates an Update as well as making sure it persists in the DB. Also worked on the Iteration and Release Notes part of the documentation. |
+| Alex | During this iteration, I completed the part of the wiki on missing knowledge and independent learning. I also implemented the UI for editing project updates and completed the integration of frontend with backend for it. Lastly, I designed the UI and flow for attaching media. |
+| Houda | During the third iteration, I completed the economic section in our Wiki and finished and merged the UI feature that allows users to follow and unfollow a creator. I also actively participated in the usability testing discussion by creating a poll on GitHub, which led to the decision to use Maze as our usability testing tool. Additionally, I contributed to the end-to-end (E2E) testing discussion on GitHub and completed the acceptance test for viewing another user's profile. |
+| Lilia | This iteration, I updated the project budget on our GitHub wiki and researched and tried several usability testing tools. I also split profile-editors.tsx into four smaller files, one for each editor, to make the code easier to read and maintain. |
+| Steven | This iteration, I wrote the wiki’s performance section, reviewed minor PRs, recorded acceptance test proof for registration, and contributed to research/discussion on E2E testing and usability testing tools. |
 
 ---
 
