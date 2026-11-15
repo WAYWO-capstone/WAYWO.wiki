@@ -453,4 +453,4 @@ Action items:
 
 - Change the font of "WAYWO" on the login page to the font added to the selected design. (Steven?) https://github.com/WAYWO-capstone/WAYWO/issues/259
 - Consider adding a links section for external project resources, such as YouTube videos, as suggested by the stakeholder.
-- Create a discussion to vote and give opinions
+- Create a discussion to vote and give opinions https://github.com/WAYWO-capstone/WAYWO/discussions/290
