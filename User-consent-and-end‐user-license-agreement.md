@@ -1,6 +1,6 @@
 **Project:** WAYWO, a platform for makers to document and share their projects
 
-**Team:** Amal Sabsabi, Alexansdre Catellier, Pamela Daniel, Mia Moreau, Houda Filali, Lilia Messaoudi, Quinton Shannon, Duc Vinh Lam, Victor Bruson, Manel Hellou
+**Team:** Amal Sabsabi, Alexandre Catellier, Pamela Daniel, Mia Moreau, Houda Filali, Lilia Messaoudi, Quinton Shannon, Duc Vinh Lam, Victor Bruson, Manel Hellou
 
 SOEN 490, Concordia University
 
