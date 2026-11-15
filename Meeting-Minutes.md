@@ -393,3 +393,62 @@ Here is what we need to discuss during our next all-team meeting (w.r.t. this me
 - Do we actually need categories? Or are tags enough? => taken care of in bug [#246](https://github.com/WAYWO-capstone/WAYWO/issues/246)
 - Should we put the logo instead of "WAYWO" in the login page => Created bug [#259](https://github.com/WAYWO-capstone/WAYWO/issues/259)
 - Go over US 20 to make sure we are all on the same page 
+
+# Template
+Date: DD-MM-YYYY
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y|
+| Mia         | Y|
+| Quinton     | Y|
+| Alex        | Y|
+| Steven      | Y|
+| Pamela      | Y|
+| Manel       | Y|
+| Houda       | Y|
+| Victor      | Y|
+| Lilia       | N|
+| Stakeholder | Y|
+
+Note taker: Houda
+
+Notes: 
+Steven presented AT 2.12, AT 2.13, and AT 2.14, which had been partially approved during previous iterations.
+- Presented video proofs.
+- All three acceptance tests were fully approved by the PO.
+
+
+
+Steven presented AT 3.15 (Add progress updates).
+- All acceptance criteria were met.
+- Approved by the PO.
+
+
+
+Steven presented AT 3.20 (Chronological Updates).
+- All acceptance criteria were met.
+- Approved by the PO.
+
+
+
+Steven presented AT 5.26 (Upload Project Files).
+- All acceptance criteria were met.
+- The stakeholder suggested adding a links section so users can include external resources, such as YouTube inspiration videos.
+- A question was raised about whether a non-owner can add a resource to a project.
+  - Alex confirmed that authentication is checked in the backend, so non-owners cannot add resources.
+- Approved by the PO.
+
+
+
+Discussed the login page design.
+- The stakeholder initially preferred the option where the logo appears twice.
+- The team had mixed preferences between the proposed designs.
+- Amal preferred the option where "WAYWO" is displayed as text using the same font as the logo.
+  - The stakeholder also liked this option.
+  - The team decided on a design that balances the two preferred options: using the WAYWO text with the logo's font.
+  - This option was selected.
+
+Action items:
+- Change the font of "WAYWO" on the login page to the font added to the selected design. (Steven?)
+- Consider adding a links section for external project resources, such as YouTube videos, as suggested by the stakeholder.
+- Create a discussion to vote and give opinions
