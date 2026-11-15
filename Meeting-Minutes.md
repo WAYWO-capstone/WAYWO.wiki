@@ -413,6 +413,7 @@ Date: 15-11-2026
 Note taker: Houda
 
 Notes: 
+
 Steven presented AT 2.12, AT 2.13, and AT 2.14, which had been partially approved during previous iterations.
 - Presented video proofs.
 - All three acceptance tests were fully approved by the PO.
@@ -449,6 +450,7 @@ Discussed the login page design.
   - This option was selected.
 
 Action items:
+
 - Change the font of "WAYWO" on the login page to the font added to the selected design. (Steven?)
 - Consider adding a links section for external project resources, such as YouTube videos, as suggested by the stakeholder.
 - Create a discussion to vote and give opinions
