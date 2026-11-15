@@ -394,8 +394,8 @@ Here is what we need to discuss during our next all-team meeting (w.r.t. this me
 - Should we put the logo instead of "WAYWO" in the login page => Created bug [#259](https://github.com/WAYWO-capstone/WAYWO/issues/259)
 - Go over US 20 to make sure we are all on the same page 
 
-# Template
-Date: DD-MM-YYYY
+# Nov 15 - Stakeholder
+Date: 15-11-2026
 | Name        | Attendance? |
 | --------    | -------- |
 | Amal        | Y|
