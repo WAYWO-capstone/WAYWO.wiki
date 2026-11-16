@@ -80,13 +80,13 @@ This iteration focused on completing the authentication and project modules, nam
 | [US3](https://github.com/WAYWO-capstone/WAYWO/issues/7) | As a user, I want to manage my profile so that other makers can learn more about me. | 8 | Completed |
 | [US4](https://github.com/WAYWO-capstone/WAYWO/issues/8) | As a user, I want to view another user's profile so that I can discover their projects and interests. | 5 | Completed |
 | [US5](https://github.com/WAYWO-capstone/WAYWO/issues/9) | As a guest user, I want to view projects without creating an account so that I can explore WAYWO before deciding to register. | 3 | Completed |
-| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Completed |
+| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Pushed |
 | [US7](https://github.com/WAYWO-capstone/WAYWO/issues/11) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed |
 | [US8](https://github.com/WAYWO-capstone/WAYWO/issues/14) | As a maker, I want to create a project with a title, description, category, and other relevant information so that I can document what I am building. | 8 | Completed |
 | [US9](https://github.com/WAYWO-capstone/WAYWO/issues/15) | As a maker, I want to edit my project information so that I can keep it accurate as my project evolves. | 5 | Completed |
 | [US10](https://github.com/WAYWO-capstone/WAYWO/issues/16) | As a maker, I want to delete my project so that I can remove projects I no longer want to share. | 3 | Completed |
 | [US11](https://github.com/WAYWO-capstone/WAYWO/issues/17) | As a maker, I want to set a project as active or completed so that others can understand its current state. | 5 | Completed |
-| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Completed |
+| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Pushed |
 | [US13](https://github.com/WAYWO-capstone/WAYWO/issues/19) | As a maker, I want to save my project as a draft so that I can work on it before making it publicly available. | 5 | Completed |
 | [US14](https://github.com/WAYWO-capstone/WAYWO/issues/20) | As a maker, I want my draft project to automatically save my changes so that I do not lose my work. | 5 | Completed |
 | **Total** | | **87** | |
@@ -95,12 +95,12 @@ This iteration focused on completing the authentication and project modules, nam
 
 | Metric | Value |
 | :--- | :---: |
-| **Completed USP** | **87 USP** |
-| **Velocity** | **87 USP/Iteration** |
+| **Completed USP** | **71 USP** |
+| **Velocity** | **71 USP/Iteration** |
 
 **Deferred Work:**
 
-No tasks were deferred to the next iteration.
+Tasks [#58](https://github.com/WAYWO-capstone/WAYWO/issues/58) and [#76](https://github.com/WAYWO-capstone/WAYWO/issues/76) were pushed which caused [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) and [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) (respectively) to be pushed to the next iteration.
 
 **Additional Work:**
 
@@ -110,12 +110,12 @@ No additional tasks were added during this iteration.
 
 | Points | Stories | Count | Hours each | Subtotal |
 | :---: | :--- | :---: | :---: | :---: |
-| 8 | US1, US2, US3, US6, US7, US8, US12 | 7 | 16 | 112 |
+| 8 | US1, US2, US3, US7, US8 | 5 | 16 | 80 |
 | 5 | US4, US9, US11, US13, US14 | 5 | 10 | 50 |
 | 3 | US5, US10 | 2 | 6 | 12 |
-| **Total** | | | | **174 hours** |
+| **Total** | | | | **142 hours** |
 
-**Contractor Estimation** = 174 Estimated Hours * $50 CAD/hour = **$8700 CAD**
+**Contractor Estimation** = 142 Estimated Hours * $50 CAD/hour = **$7100 CAD**
 
 ### Retrospective
 
@@ -156,14 +156,16 @@ This iteration focused on making progress on the documentation module, namely, E
 | :---: | :--- | :---: | :---: |
 | [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress |
 | [US17](https://github.com/WAYWO-capstone/WAYWO/issues/134) | As a maker, I want to edit or delete my updates so that I can correct or update information. | 10 | Completed |
-| **Total** | | **22** | |
+| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Completed |
+| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Completed |
+| **Total** | | **38** | |
 
 **Project Velocity after Iteration 3:**
 
 | Metric | Value |
 | :--- | :---: |
-| **Completed USP** | **17 USP** |
-| **Velocity** | **52 USP/Iteration** |
+| **Completed USP** | **26 USP** |
+| **Velocity** | **48 USP/Iteration** |
 
 **Deferred Work:**
 
@@ -179,9 +181,10 @@ No additional tasks were added during this iteration.
 | :---: | :--- | :---: | :---: | :---: |
 | 12 | US15 | 1 | 24 | 24 |
 | 10 | US17 | 1 | 20 | 20 |
-| **Total** | | | | **44 hours** |
+| 8 | US6, US12 | 2 | 16 | 32 |
+| **Total** | | | | **76 hours** |
 
-**Contractor Estimation** = 44 Estimated Hours * $50 CAD/hour = **$2200 CAD**
+**Contractor Estimation** = 76 Estimated Hours * $50 CAD/hour = **$3800 CAD**
 
 ### Retrospective
 
