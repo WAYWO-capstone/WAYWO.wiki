@@ -394,6 +394,63 @@ Here is what we need to discuss during our next all-team meeting (w.r.t. this me
 - Should we put the logo instead of "WAYWO" in the login page => Created bug [#259](https://github.com/WAYWO-capstone/WAYWO/issues/259)
 - Go over US 20 to make sure we are all on the same page 
 
+
+# Nov 10 - All-team
+**Date:** 10-11-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        |Y|
+| Mia         |Y|
+| Quinton     |Y|
+| Alex        |Y|
+| Steven      |Y|
+| Pamela      |Y|
+| Manel       |Y|
+| Houda       |Y|
+| Victor      |Y|
+| Lilia       |Y|
+| Stakeholder |N|
+
+Note taker: Mia
+
+Notes:
+
+Release demo/presentation: Amal, Alex, and Steven will do the recording
+
+LLL requirements: 
+- See the document in the drive (LLS BS)
+- Everyone needs to create their own issue for it
+- Don't forget the [LLL] tag!
+- See the document in ‘Structure for SOEN490’ for instructions (Life-Long Learning tab)
+- Not sure about overlapping issues; we could justify it
+
+Roadmap:
+- Excel sheet with all project info
+- Ideal hours in the summary tab are related to the scale tab
+
+Figma:
+- Clean up your workspace, remove resolved comments
+- Add relevant notes like in minicap
+- Bug about logo on login page:
+- Proposed compromise: Keep text only on the login page but change WAYWO font to the same as the font as the logo
+
+Updates: everyone gave their updates for the work done so far, everyone is on track
+
+E2E: each one of us will write a test at some point, make sure you have E2E up and running
+
+PO meeting Sunday, user stories must be done by Monday
+
+Fill out individual contribution before release deadline
+
+Action items:
+
+Everyone:
+- Create an LLM issue
+- Clean up Figma
+- Set up E2E
+- Fill out individual contribution before release deadline
+
+
 # Nov 15 - Stakeholder
 Date: 15-11-2026
 | Name        | Attendance? |
