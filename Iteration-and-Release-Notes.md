@@ -41,10 +41,15 @@ No ideal time was estimated this iteration. Therefore, contractor estimation can
 ### Retrospective
 
 #### What Went Well?
+Everyone got the backend and frontend running. The documentation was in place before coding started, and it was useful once implementation began. The domain model diagram and architecture gave the team a shared picture of the data to build on and the structure of the project.
+
+We decided to split the group into two full-stack teams. Each team takes on a feature from database to the UI, so that a user story can stay within one team and does not have to wait on a separate team to finish the other half. 
 
 #### What Went Wrong?
+Agreeing on the architecture and the domain model was difficult because some areas of the projects were still unclear. A subteam was working on them and did not feel comfortable making those decisions for the whole team, so there was a lot of back and forth. The subteam kept bringing questions to the team before anything was settled. 
 
 #### What Improvements Did/Will You Make?
+For the domain model and architecture diagram, the subteam working on them built the first version, then presented both in a meeting and explained them. The whole team gave feedback, and the diagrams were adjusted from that feedback. That kept the work with a small group, which was a better and more efficient use of the meeting than having everyone draft the diagrams together. 
 
 ### Individual Contributions
 
@@ -120,10 +125,23 @@ No additional tasks were added during this iteration.
 ### Retrospective
 
 #### What Went Well?
+In this iteration, we delivered 12 out of the 14 user stories planned. We had a velocity of 66 instead of 71 as planned. This can be explained by the fact that we were learning to work together as a team and also seeing what would be our limit of work that could be completed. By not completing everything, we learned what is realistic of our abilities and how to work together. In addition, working separately let each team stay with its own module; no one was pulled into the other’s team tasks, so the workload stayed manageable.
 
 #### What Went Wrong?
+The two-subteam split also had a drawback: it made it hard to see the other team’s status. It was unclear when they were stuck and needed help, and unclear when they had room to take more work.
+
+Sharing the code was also difficult. The branch setup had three levels. Someone opened a dev branch to work on a task. A PR merged that branch into a feature branch. When all tasks for that feature were completed, another PR merged that feature branch into the sprint branch. Both the feature branch and the sprint branch were protected. The issue with that is that code stayed on feature branches and was not merged into `sprint-1` often enough, so the other team could not easily build on it. For example, keeping colors and styling consistent meant a lot of back and forth through earlier PRs. The fact that the feature branches and the sprint branch were protected made that sharing even more tedious, especially while the two teams still depended on the same early code. 
+
+We also had a few organization issues on Github. The frontend and backend labels were both pink, so they were hard to tell apart; PRs had no shared format, so they were sometimes missing important information; and issues were not moved on the project board in a consistent way (for example, an issue someone was already working on was not always in the “In Progress” column), so it was hard to keep track of the status of the work.
 
 #### What Improvements Did/Will You Make?
+These were the changes suggested at the end of the sprint:
+- Give frontend and backend labels different colors
+- For the branch issue, two suggestions were made. The first was to merge the completed work into the sprint branch more often, so that feature branches can be rebased onto the latest code. The second was to drop feature branches altogether and merge each dev branch directly into the protected sprint branch. We chose the second option because finished work had to pass through two protected branches, and that extra step was slowing us down while the teams still needed to share code.
+- Put the PR “In Progress” when work starts and move it to “Review” when review starts, and use one PR format
+  - `#TASK_NBR: TITLE` for the name
+  - Using labels such as `FEAT`, `FRONT` or `BACKEND`
+  - Adding a milestone `iteration-XX` to it
 
 ### Individual Contributions
 
@@ -189,10 +207,31 @@ No additional tasks were added during this iteration.
 ### Retrospective
 
 #### What Went Well?
+Most of the planned documentation work was completed. [US 15](https://github.com/WAYWO-capstone/WAYWO/issues/84) and [US 17](https://github.com/WAYWO-capstone/WAYWO/issues/134) were planned at 23 story points, and 18 of those points were finished. The remaining 5 are explained below (in section “What went wrong?”).
+
+Pull requests were ready a day before the deadline. That left us a full day to review and merge, so the end of the sprint stayed manageable and did not feel like a rush. 
+
+Tool decisions were made in GH discussions, which leaves a record of why a tool was chosen. The usability test tool and end-to-end testing tool were chosen after a discussion and a poll.
 
 #### What Went Wrong?
+Our teammate Alexandre Careau dropped the course. That left a gap in the team, and despite our best efforts to redistribute his workload, tasks [#127](https://github.com/WAYWO-capstone/WAYWO/issues/127) and [#128](https://github.com/WAYWO-capstone/WAYWO/issues/128) had to move to the next iteration. That is why our completed velocity was 18 against a plan of 23.
+
+The sprint also overlapped midterms. All of us were busy with other classes, so there was less time for capstone and the remaining work was harder to finish.
+
+Team 2 spent a lot of time reorganizing issues and user stories. The user stories had been written around a single feature without thinking about the next ones. Once the later features were added, some issues overlapped or left pieces out, so they had to be rearranged.
+
+Task tracking was uneven. The actual completion time was not recorded consistently, so the contractor estimates were harder to calculate and the plan for the next iterations were harder to make. 
+
+Story points and estimated hours on subtasks are still added up manually which can take up some time.
 
 #### What Improvements Did/Will You Make?
+Plan lighter sprints during midterms and finals, and put more work in sprints that do not overlap exam periods.
+
+Record the actual completion time on each task, so that contractor estimation and future planning are based on real numbers.
+
+Improve communication and stay consistent with it, including when a task is started, when it is finished, and when help is needed.
+
+Look into summing story points and estimated hours from subtasks automatically, to avoid unnecessary manual calculation. 
 
 ### Individual Contributions
 
@@ -257,10 +296,36 @@ The following bugs were identified and fixed.
 ### Retrospective
 
 #### What Went Well?
+All user stories planned for this sprint were completed. Only two tasks were pushed to the next sprint, and those are bugs ([#258](https://github.com/WAYWO-capstone/WAYWO/issues/258) and [#260](https://github.com/WAYWO-capstone/WAYWO/issues/260)).
+
+Pull requests were reviewed within the day, so work did not sit waiting for a review and that kept the iteration moving. 
+
+The PR template gave reviews a shared structure. The same sections showed up on every PR, so the important information was included and reviews stayed consistent. The CI check on titles kept them in one format (ex: #123: Title), which made the list of PRs easier to scan. 
+
+The Nova team posted task updates in their group chat throughout the iteration, so they were up to date before the weekly meeting. 
+
+A sheet that totals story points per task and per story was useful this iteration. It gave the lead a clearer picture of how much work was underway, and it gives the team a shared view of what is planned for this iteration and the ones after it.
 
 #### What Went Wrong?
+ After four iterations, we noticed that an epic does not always fit in one iteration. Features inside that epic still depend on features from another one, so scheduling a whole epic for a single sprint leaves some features blocked by others.
+
+The PR title CI check only accepts one issue number. Some PRs closed two tasks, but it was not possible to list both issue numbers (or the test fails).
+
+Stakeholder meetings that walk through acceptance tests still leave the follow-up in the minutes. Tasks, bugs and improvements created from this meeting are not opened in GH during the meeting, and the acceptance test is not linked to its task at the time, so the team has to reread the minutes afterward and make sure nothing was missed.
 
 #### What Improvements Did/Will You Make?
+Keep reviewing PRs within the day to keep the iteration moving. 
+
+Keep the habit of posting updates in the group chat and not waiting for the weekly meeting. That shortens the meetings and ensures that we are all up to date most of the time (we don’t have to wait a whole week to get updated).
+
+Keep the story-point sheet for planning this iteration and the ones after it to avoid overestimation or underestimation (as much as possible).
+
+Loosen the title pattern in the PR CI check so one PR can name more than one task, and add more small checks in the same style, so that details like formatting are caught by CI to ensure consistency.
+
+Plan the next iterations around the dependencies inside an epic. Schedule the features that others depend on first, and leave the dependent features for a later iteration. 
+
+At the next stakeholder meeting that reviews acceptance tests, someone (other than the person taking the minutes) will create the tasks and bugs in GH during the meeting and link each acceptance test to its task. The person taking minutes can then point at those issues as the actions from the meeting.  
+
 
 ### Individual Contributions
 
