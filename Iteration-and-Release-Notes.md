@@ -78,23 +78,23 @@ This iteration focused on completing the authentication and project modules, nam
 
 **User Stories and Completion:**
 
-| Story ID | Name | Planned USP | Status |
-| :---: | :--- | :---: | :---: |
-| [US1](https://github.com/WAYWO-capstone/WAYWO/issues/5) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed |
-| [US2](https://github.com/WAYWO-capstone/WAYWO/issues/6) | As a user, I want to log in and log out so that my account and projects are secure. | 8 | Completed |
-| [US3](https://github.com/WAYWO-capstone/WAYWO/issues/7) | As a user, I want to manage my profile so that other makers can learn more about me. | 8 | Completed |
-| [US4](https://github.com/WAYWO-capstone/WAYWO/issues/8) | As a user, I want to view another user's profile so that I can discover their projects and interests. | 5 | Completed |
-| [US5](https://github.com/WAYWO-capstone/WAYWO/issues/9) | As a guest user, I want to view projects without creating an account so that I can explore WAYWO before deciding to register. | 3 | Completed |
-| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Pushed |
-| [US7](https://github.com/WAYWO-capstone/WAYWO/issues/11) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed |
-| [US8](https://github.com/WAYWO-capstone/WAYWO/issues/14) | As a maker, I want to create a project with a title, description, category, and other relevant information so that I can document what I am building. | 8 | Completed |
-| [US9](https://github.com/WAYWO-capstone/WAYWO/issues/15) | As a maker, I want to edit my project information so that I can keep it accurate as my project evolves. | 5 | Completed |
-| [US10](https://github.com/WAYWO-capstone/WAYWO/issues/16) | As a maker, I want to delete my project so that I can remove projects I no longer want to share. | 3 | Completed |
-| [US11](https://github.com/WAYWO-capstone/WAYWO/issues/17) | As a maker, I want to set a project as active or completed so that others can understand its current state. | 5 | Completed |
-| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Pushed |
-| [US13](https://github.com/WAYWO-capstone/WAYWO/issues/19) | As a maker, I want to save my project as a draft so that I can work on it before making it publicly available. | 5 | Completed |
-| [US14](https://github.com/WAYWO-capstone/WAYWO/issues/20) | As a maker, I want my draft project to automatically save my changes so that I do not lose my work. | 5 | Completed |
-| **Total** | | **87** | |
+| Story ID | Name | Planned USP | Status | AT |
+| :---: | :--- | :---: | :---: | :---: | 
+| [US1](https://github.com/WAYWO-capstone/WAYWO/issues/5) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed | Accepted |
+| [US2](https://github.com/WAYWO-capstone/WAYWO/issues/6) | As a user, I want to log in and log out so that my account and projects are secure. | 8 |Completed |Accepted |
+| [US3](https://github.com/WAYWO-capstone/WAYWO/issues/7) | As a user, I want to manage my profile so that other makers can learn more about me. | 8 |Completed |Accepted |
+| [US4](https://github.com/WAYWO-capstone/WAYWO/issues/8) | As a user, I want to view another user's profile so that I can discover their projects and interests. | 5 | Completed |Accepted |
+| [US5](https://github.com/WAYWO-capstone/WAYWO/issues/9) | As a guest user, I want to view projects without creating an account so that I can explore WAYWO before deciding to register. | 3 | Completed |Accepted |
+| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Pushed | Partially Accepted |
+| [US7](https://github.com/WAYWO-capstone/WAYWO/issues/11) | As a user, I want to create an account so that I can use WAYWO. | 8 | Completed |Accepted |
+| [US8](https://github.com/WAYWO-capstone/WAYWO/issues/14) | As a maker, I want to create a project with a title, description, category, and other relevant information so that I can document what I am building. | 8 | Completed |Accepted |
+| [US9](https://github.com/WAYWO-capstone/WAYWO/issues/15) | As a maker, I want to edit my project information so that I can keep it accurate as my project evolves. | 5 | Completed |Accepted |
+| [US10](https://github.com/WAYWO-capstone/WAYWO/issues/16) | As a maker, I want to delete my project so that I can remove projects I no longer want to share. | 3 | Completed |Accepted |
+| [US11](https://github.com/WAYWO-capstone/WAYWO/issues/17) | As a maker, I want to set a project as active or completed so that others can understand its current state. | 5 | Completed | Partially Accepted |
+| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Pushed | Partially Accepted |
+| [US13](https://github.com/WAYWO-capstone/WAYWO/issues/19) | As a maker, I want to save my project as a draft so that I can work on it before making it publicly available. | 5 | Completed | Partially Accepted |
+| [US14](https://github.com/WAYWO-capstone/WAYWO/issues/20) | As a maker, I want my draft project to automatically save my changes so that I do not lose my work. | 5 | Completed | Partially Accepted |
+| **Total** | | **87** | | | 
 
 **Project Velocity after Iteration 2:**
 
@@ -170,13 +170,13 @@ This iteration focused on making progress on the documentation module, namely, E
 
 **User Stories and Completion:**
 
-| Story ID | Name | Planned USP | Status |
-| :---: | :--- | :---: | :---: |
-| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress |
-| [US17](https://github.com/WAYWO-capstone/WAYWO/issues/134) | As a maker, I want to edit or delete my updates so that I can correct or update information. | 10 | Completed |
-| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Completed |
-| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Completed |
-| **Total** | | **38** | |
+| Story ID | Name | Planned USP | Status | AT |
+| :---: | :--- | :---: | :---: | :---: | 
+| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress | Not Reviewed |
+| [US17](https://github.com/WAYWO-capstone/WAYWO/issues/134) | As a maker, I want to edit or delete my updates so that I can correct or update information. | 10 | Completed | Accepted | 
+| [US6](https://github.com/WAYWO-capstone/WAYWO/issues/10) | As a user, I want to follow a creator so that I can keep up with their projects and new content. | 8 | Completed | Accepted|
+| [US12](https://github.com/WAYWO-capstone/WAYWO/issues/18) | As a user, I want to view a project's complete history so that I can understand how it developed from beginning to end. | 8 | Completed | Accepted |
+| **Total** | | **38** | | |
 
 **Project Velocity after Iteration 3:**
 
@@ -260,23 +260,31 @@ This iteration focused on expanding project documentation and resource capabilit
 
 **User Stories and Completion:**
 
-| Story ID | Name | Planned USP | Status |
-| :---: | :--- | :---: | :---: |
-| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | In Progress |
-| [US19](https://github.com/WAYWO-capstone/WAYWO/issues/143) | As a maker, I want to document problems and solutions encountered during my project so that others can learn from my experience. | 10 | In Progress |
-| [US20](https://github.com/WAYWO-capstone/WAYWO/issues/176) | As a user, I want to view a project's updates in chronological order so that I can follow how the project evolved. | 4 | In Progress |
-| [US26](https://github.com/WAYWO-capstone/WAYWO/issues/220) | As a maker, I want to upload project files so that I can share resources needed to understand or reproduce my project. | 12 | In Progress |
-| **Total** | | **38** | |
+| Story ID | Name | Planned USP | Status | AT |
+| :---: | :--- | :---: | :---: | :---: | 
+| [US15](https://github.com/WAYWO-capstone/WAYWO/issues/84) | As a maker, I want to add progress updates to my project so that I can document its development over time. | 12 | Completed | Accepted |
+| [US19](https://github.com/WAYWO-capstone/WAYWO/issues/143) | As a maker, I want to document problems and solutions encountered during my project so that others can learn from my experience. | 10 | Completed | Not Reviewed |
+| [US20](https://github.com/WAYWO-capstone/WAYWO/issues/176) | As a user, I want to view a project's updates in chronological order so that I can follow how the project evolved. | 4 | Completed | Accepted |
+| [US26](https://github.com/WAYWO-capstone/WAYWO/issues/220) | As a maker, I want to upload project files so that I can share resources needed to understand or reproduce my project. | 12 | Completed | Accepted |
+| **Total** | | **38** | | |
 
 
 **Project Velocity after Iteration 4:**
 
 | Metric | Value |
 | :--- | :---: |
-| **Completed USP** | **[] USP** |
-| **Velocity** | **[] USP/Iteration** |
+| **Completed USP** | **38 USP** |
+| **Velocity** | **45 USP/Iteration** |
 
 **Deferred Work:**
+
+The following bugs were deferred to next iteration.
+
+| Bug Title |
+| :--- |
+| [Differentiating between draft and published (active, complete)](https://github.com/WAYWO-capstone/WAYWO/issues/258) |
+| [Home Page VS Explore Page](https://github.com/WAYWO-capstone/WAYWO/issues/260) |
+| **Total: 2 bugs deferred** |
 
 **Additional Work:**
 
@@ -289,9 +297,18 @@ The following bugs were identified and fixed.
 | ['Publish' button disappears when 'Create project' form autosaves](https://github.com/WAYWO-capstone/WAYWO/issues/247) |
 | [Navigation tabs should match decided structure](https://github.com/WAYWO-capstone/WAYWO/issues/254) |
 | [Cancel button should discard autosaved changes](https://github.com/WAYWO-capstone/WAYWO/issues/256) |
-| **Total: [] bugs fixed** |
+| **Total: 5 bugs fixed** |
 
 **Contractor Estimation:**
+
+| Points | Stories | Count | Hours each | Subtotal |
+| :---: | :--- | :---: | :---: | :---: |
+| 12 | US15, US26 | 2 | 24 | 48 |
+| 10 | US19 | 1 | 20 | 20 |
+| 4 | US20 | 1 | 8 | 8 |
+| **Total** | | **4** | | **76 hours** |
+
+**Contractor Estimation** = 76 Estimated Hours × $50 CAD/hour = **$3800 CAD**
 
 ### Retrospective
 
