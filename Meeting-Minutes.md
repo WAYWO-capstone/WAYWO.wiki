@@ -511,3 +511,44 @@ Action items:
 - Change the font of "WAYWO" on the login page to the font added to the selected design. (Steven?) https://github.com/WAYWO-capstone/WAYWO/issues/259
 - Consider adding a links section for external project resources, such as YouTube videos, as suggested by the stakeholder.
 - Create a discussion to vote and give opinions https://github.com/WAYWO-capstone/WAYWO/discussions/290
+
+
+# Nov 17 - All-Team
+Date: 17-11-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y |
+| Mia         | Y |
+| Quinton     | Y |
+| Alex        | Y |
+| Steven      | Y |
+| Pamela      | Y |
+| Manel       | Y |
+| Houda       | Y |
+| Victor      | N |
+| Lilia       | Y |
+| Stakeholder | N |
+
+Note taker: Steven
+
+Notes:
+Discussed allowing users to switch a project status from “published” to “draft”:
+- We don’t want to allow users to switch from published to draft
+
+Brought up Houda’s discussion on adding a new links section, invitation for team members to vote
+- Majority voted yes, see [discussion post](https://github.com/WAYWO-capstone/WAYWO/discussions/290)
+
+For future PO meetings:
+- proposal: one person taking meeting minutes, and another person opening tasks and discussions (or creating a to-do/action items list in the minutes), as opposed to one single person taking minutes, and Amal opening tasks after the fact
+- A new issue type was created called “Improvement” for tasks that come up during PO meetings/post usability tests, so we don’t need to classify everything that shows up as a bug.
+
+Everyone needs to open an LLL issue by tonight.
+
+Iteration 5 planning
+- US 31 (search projects) was originally in iteration 7, which is now moved to iteration 5; however, there’s a lot related to testing + improvements + work on deployment + US 16 (attach media), US 21 (preview projects)
+- After discussion, we’re moving US 31 back to iteration 7 due to the already heavy workload of iteration 5
+
+Reviewed iteration 6 issues given that it’ll be during finals season. The user stories revolve around resources, and are relatively tame, so no change.
+
+
+Action items:
