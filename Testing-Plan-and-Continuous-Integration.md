@@ -7,7 +7,7 @@ Testing on WAYWO covers four areas: the backend API, the frontend interface, end
 | Backend unit, integration and API tests | Pytest | `backend/` | Yes, on every PR and push to `main` |
 | Frontend component tests | Vitest + React Testing Library | `frontend/tests/` (`*.test.ts`) | Yes, on every PR and push to `main` |
 | End-to-end tests | Playwright | `frontend/e2e/` (`*.spec.ts`) | Being added ([#308](https://github.com/WAYWO-capstone/WAYWO/issues/308)) |
-| Documentation-generation evaluation | Pytest + scoring script | backend | Manual / scheduled |
+| Documentation generation | To be decided | backend | To be decided (feature not implemented yet) |
 | Usability testing | Maze (design), live sessions (product) | [[Usability Testing]] | No, run with participants |
 
 ## Backend Testing
@@ -89,23 +89,15 @@ The initial setup was completed during Release 1 ([#216](https://github.com/WAYW
 
 ## Testing the Documentation Generation
 
-Generating documentation from a project's history is WAYWO's core technical goal, so it gets its own testing approach. Its output is not a simple pass/fail result, so it is tested in two ways:
+> **Status: to be implemented later.** Documentation generation has not been built yet, so it has no tests. How to test it properly still needs to be evaluated once the feature's design is settled.
 
-**1. Automated correctness tests** (Pytest tests that check properties that must always hold)
+Generating documentation from a project's history is WAYWO's core technical goal. Its output is not a simple pass/fail result, so normal tests alone may not be enough to judge it. Before it is implemented, the team will evaluate and decide:
 
-- Every generated section links back to at least one real update, discussion or resource in the original project. This gives traceability.
-- None of the links point to content from another project or to content that doesn't exist.
-- Edge cases are handled cleanly, for example a project with a single update.
+- which properties can be checked with ordinary Pytest tests, for example that every generated section links back to a real update, discussion or resource in the same project, and that edge cases such as a project with a single update are handled;
+- whether output quality should be measured, and how, for example by comparing generated documentation against hand-written reference documentation for sample projects;
+- when any evaluation should run (on every PR, manually, or before a release) and whether it should block merging.
 
-**2. Evaluation against a reference dataset** (comparison against a small set of hand-written "expected" documentation for sample projects)
-
-A script scores the generated documentation on how well it matches the reference documentation:
-
-- **Coverage:** how much of the expected information is present.
-- **Accuracy:** how much of the extracted information is correct and relevant.
-- **Traceability:** the percentage of generated items correctly linked to their source content.
-
-These scores are recorded over time, so the team can tell whether a change to the model or pipeline actually improves results or makes them worse.
+This section will be updated with the chosen approach when the feature is implemented.
 
 ## Usability Testing
 
@@ -137,24 +129,8 @@ The work is tracked in [#187 – Usability Testing on design](https://github.com
 
 Full results, task-by-task analysis and limits of the data are on the **[[Usability Testing]]** results page.
 
-- 26 people consented and 18 to 20 completed each block of 10 prototype tasks, 3 multiple-choice questions, 1 rating scale and 2 open questions.
-- 9 of 10 tasks had a 100% success rate. "Update your email" had 94.4% because one person dropped off.
-- Five tasks had misclick rates above 50%: viewing your projects, updating your email, registration, updating your bio and viewing your public profile. The problem is finding where to click, not finishing the task.
-- Ease of finding where to update a project: 4.3 / 5 on average.
-
-Resulting action items:
-
-| Change | Issue | Story |
-|---|---|---|
-| Make timestamps relative instead of absolute in the update history | [#178](https://github.com/WAYWO-capstone/WAYWO/issues/178) | US 20 |
-| Label draft visibility on the Drafts tab and the publish step | [#321](https://github.com/WAYWO-capstone/WAYWO/issues/321) | US 13 |
-| Make an update's title and text open edit mode, and show a visible edit icon to the owner | [#322](https://github.com/WAYWO-capstone/WAYWO/issues/322) | US 17 |
-| Make profile fields open edit mode on click | [#323](https://github.com/WAYWO-capstone/WAYWO/issues/323) | US 3 |
-| Rework the avatar menu | [#325](https://github.com/WAYWO-capstone/WAYWO/issues/325) | US 3 |
-
 ### Next rounds
 
-- Re-test the changed flows to confirm the misclick rates go down.
 - Near the end of development, run feedback sessions on the working app. Participants document a project on the platform or review generated documentation for an existing project. They then rate how understandable and useful it is, and whether it would help them reproduce the project.
 
 ## Continuous Integration Strategy
@@ -166,7 +142,6 @@ GitHub Actions automatically checks every change to the codebase before it can b
 - **On every pull request:** the full lint, type-check and test pipeline runs.
 - **On every push to `main`:** the same pipeline runs again, confirming the merged result still works.
 - **Manually** (`workflow_dispatch`): the pipeline can be re-run from the Actions tab.
-- **Manually or on a longer schedule (planned):** the documentation-generation evaluation. It is slower than the regular tests and reports scores rather than a strict pass/fail, so it doesn't block normal development.
 - **After deploys, nightly and weekly (planned):** the Playwright smoke and regression stages described in [When E2E tests run](#when-e2e-tests-run).
 
 ### Pipeline Jobs
