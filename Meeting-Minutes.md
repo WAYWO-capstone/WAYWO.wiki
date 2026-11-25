@@ -552,3 +552,36 @@ Reviewed iteration 6 issues given that it’ll be during finals season. The user
 
 
 Action items:
+
+# Nov 24 - All-Team
+Date: 24-11-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y |
+| Mia         | Y |
+| Quinton     | Y |
+| Alex        | Y |
+| Steven      | Y |
+| Pamela      | Y |
+| Manel       | Y |
+| Houda       | Y |
+| Victor      | Y |
+| Lilia       | Y |
+| Stakeholder | N/A |
+
+Note taker: Quinton
+
+Notes:
+
+GitHub Discussions:
+- Prompted team to vote for this [discussion](https://github.com/WAYWO-capstone/WAYWO/discussions/328).
+- Cleared up the difference between draft and unpublished state: unpublished state would act as an archive for posts and would preserve comments and likes, while draft would not contain likes or comments since it was never yet posted.
+
+New Tasks:
+- Introduced two stories for Update Media submodule: [delete](https://github.com/WAYWO-capstone/WAYWO/issues/356) and [editing](https://github.com/WAYWO-capstone/WAYWO/issues/351) media.
+- Decided to close the editing Update media user story since it is redundant (operation can be done just with delete and add)
+- Discussed whether issue [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258) should be added to this sprint. Decided to evaluate scope then decide.
+
+
+Action items:
+- Evaluate scope of [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258)
