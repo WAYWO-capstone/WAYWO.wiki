@@ -585,3 +585,4 @@ New Tasks:
 
 Action items:
 - Evaluate scope of [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258)
+- Close [#351](https://github.com/WAYWO-capstone/WAYWO/issues/351)
