@@ -28,9 +28,7 @@ WAYWO will use a client-server architecture with a separate frontend, backend, a
 * Frontend: React and TypeScript provide the user interface, accessed through a web browser.
 * Backend: Python and FastAPI handle application logic and API requests.
 * Database: PostgreSQL stores application data, including projects and their associated information.
-* Hosting: The frontend and backend will need hosting services, and the database will need a hosted or otherwise accessible database environment for external alpha testers.
+* Hosting: We compared free-tier options for each part of the system (full comparison: [[Hosting Choice and Free-Tier Limits]]). The frontend is on Cloudfare Pages, the FastAPI backend on Render's free web service, the PostgreSQL database on Neon, and uploaded media and project files in Cloudflare R2. The backend sleeps after that can take up to about a minute. 
 * Security: HTTPS will protect data transmitted between the browser and backend. Database credentials, JWT signing keys and Cloudflare R2 credentials will be stored securely using the hosting provider's environment variables or secret management, rather than being committed to the repository. Access to the alpha release will be limited to the intended testers where practical, with private projects and user-specific operations protected by server-side authentication and authorization checks. User passwords will be securely hashed using Argon2 and never stored in plain text.
-
-The team will evaluate hosting options closer to the alpha release, taking into consideration factors such as cost, expected user traffic, scalability, and ease of deployment. Render is one potential option for hosting the application and database, but other services may be considered depending on the project's needs and budget. The final hosting approach and infrastructure will be documented once a decision has been made. Any hosting requirements beyond the alpha release will be evaluated separately depending on the project's future direction.
 
 
