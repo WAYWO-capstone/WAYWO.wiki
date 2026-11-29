@@ -586,3 +586,29 @@ New Tasks:
 Action items:
 - Evaluate scope of [#258](https://github.com/WAYWO-capstone/WAYWO/issues/258)
 - Close [#351](https://github.com/WAYWO-capstone/WAYWO/issues/351)
+
+# Nov 29 - Stakeholder meeting
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | x|
+| Mia         | x|
+| Quinton     | x|
+| Alex        | x|
+| Steven      | x|
+| Pamela      | x|
+| Manel       | x|
+| Houda       | |
+| Victor      | x|
+| Lilia       | x|
+| Stakeholder | x|
+
+Note taker: Victor
+
+Notes:
+- AT 1.6 fully accepted
+- AT 2.11 fully accepted
+- AT 3.19 fully accepted
+- Keywords: Draft published active completed archived public private -> stakeholder confused with wording. Once explained it was clearer so no actions for now
+
+
+Action items:
