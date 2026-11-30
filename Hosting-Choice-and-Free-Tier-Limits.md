@@ -79,7 +79,7 @@ None of the free options we found keep the API awake all the time; every free ti
 | Frontend | **Cloudflare Pages** | Unlimited bandwidth, no sleeping, 500 builds/month |
 | Backend | **Render free web service** | Sleeps after 15 min idle; up to about 1 min to wake; 5 GB bandwidth/month |
 | Database | **Neon Free** (PostgreSQL) | 1 GB; never expires; wakes in under a second |
-| File storage | **Cloudflare R2** | 10 GB; free bandwidth |
+| File storage | **Cloudflare R2: a public bucket (profile pictures) and a private bucket (update media, signed links only) per environment** | 10 GB; free bandwidth |
 
 **Frontend.** Cloudflare Pages has no bandwidth cap and no restriction on commercial use. We rejected Netlify because each production deploy uses credits, and we plan to deploy on every merge to main from iteration 7.
 
@@ -87,7 +87,7 @@ None of the free options we found keep the API awake all the time; every free ti
 
 **Database.** We chose Neon over Supabase and Render. Render's free Postgres is deleted 30 days after creation, which does not work for a project that runs until April. Supabase does not expire, but it pauses a project after one week without activity, and it stays off until someone restores it by hand; over the winter break that would leave the live site broken. Neon sleeps after 5 minutes but wakes by itself in under a second, and it offers twice the storage (1 GB against 500 MB). Supabase remains our backup option because it bundles file storage and authentication.
 
-**File storage.** Render's free instance has no persistent disk, so uploads must live elsewhere. R2 gives 10 GB with free downloads, and it is S3-compatible, so the upload code is not tied to one provider.
+**File storage.** Render's free instance has no persistent disk, so uploads must live elsewhere. R2 gives 10 GB with free downloads, and it is S3-compatible, so the upload code is not tied to one provider. Private media is only reachable through signed links, so if a project becomes private, its files stop being accessible. Note: All four buckets share the account's 10 GB free storage, so staging test uploads should be cleared now and then.
 
 ## Risks and mitigations
 
@@ -100,6 +100,7 @@ None of the free options we found keep the API awake all the time; every free ti
 | R2 or Cloud Run asks for a payment method | Set billing alerts so we are warned before any charge. |
 | Limited restore history on Neon Free | Take regular `pg_dump` backups (iteration 7 task). |
 | Deleted media left behind in storage | Deleting media removes the file from R2, not just the database row (US-43). |
+| Public buckets use the `r2.dev` address, which Cloudflare rate-limits and does not intend for production | Acceptable for the alpha release; move production to a custom domain if we actually get one. |
 
 ## References
 
