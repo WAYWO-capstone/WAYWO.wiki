@@ -612,3 +612,54 @@ Notes:
 
 
 Action items:
+
+# Dec 1 - All-Team
+Date: 01-12-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y |
+| Mia         | Y |
+| Quinton     | Y |
+| Alex        | Y |
+| Steven      | Y |
+| Pamela      | Y |
+| Manel       | N |
+| Houda       | Y |
+| Victor      | Y |
+| Lilia       | Y |
+| Stakeholder | N |
+
+Note taker: Pamela
+
+Notes:
+### User Story Ownership
+- Starting in Iteration 6, each user story (US) will have a designated owner responsible for:
+    - Creating the associated tasks and ensuring they are assigned.
+    - Monitoring the progress of the US throughout the sprint.
+    - Ensuring all acceptance criteria are met.
+    - Managing the associated acceptance test (AT) and adding the required proof.
+    - Ensuring the US, AT, and associated tasks are in the appropriate columns on the project board.
+    - Communicating progress and blockers to the team lead.
+- One week into the iteration, US owners must communicate whether their respective user stories will be ready to present to the PO.
+- Team leads will be responsible for managing which user stories should be completed per sprint and ensuring they are communicated at least one week before implementation begins.
+
+### Pull Request Reviews
+- PR approvals consisting solely of "LGTM" will no longer be accepted. They must add meaningful feedback or specify what was reviewed and validated.
+
+### Iteration 6 Planning
+- Team 2:
+    - US 30 (Quinton's responsibility)
+    - US 22 (Pamela's responsibility)
+    - Testing tasks
+- Team Nova:
+    - US 28 (Lilia's responsibility)
+    - US 29 (Houda's responsibility)
+    - Deployment
+
+### Branching and Testing Workflow
+- Changes will be merged into the staging branch before being merged into main.
+- The application must be tested in staging to ensure existing functionality is not broken.
+- Once testing is completed and the application is validated, staging can be merged into main.
+
+### Action Items:
+- Everyone: Reminder to work on LLL goals
