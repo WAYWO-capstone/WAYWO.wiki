@@ -206,3 +206,42 @@ Reviewers must check the following areas before approving a pull request:
 Once a pull request has been approved, all review comments have been resolved and all GitHub Actions checks have passed, it can be merged into the main branch. Pull requests use squash-merge, which combines all the commits from a feature branch into a single commit on `main`. This keeps the Git history easier to read. Afterwards, the feature branch should be deleted so old branches don't pile up in the repo.
 
 Direct pushes to `main` should be avoided. Changes should normally enter the main branch through an approved pull request.
+
+## Regression testing
+
+Towards the end of each iteration, we will merge from staging into main, and changes will go live in production. Before changes go live, the following "flows" or "features" should all be functional.
+### Full list (last updated December 8th, 2026)
+- [ ] Authentication
+	- [ ] Login and logout
+	- [ ] Register
+- [ ] Profile
+	- [ ] View public profile
+	- [ ] Update profile information
+	- [ ] Follow and unfollow a user
+	- [ ] View follower/following list
+- [ ] Projects
+	- [ ] View projects (drafted, published)
+	- [ ] Create a project (draft, publish)
+	- [ ] Edit basic project information
+	- [ ] Edit project banner
+	- [ ] Edit project status
+	- [ ] Preview project
+	- [ ] Delete project
+- [ ] Updates
+	- [ ] View a project's updates
+	- [ ] Create a progress update
+	- [ ] Edit an update
+	- [ ] Attach media to an update
+	- [ ] Linking updates
+	- [ ] Filtering and sorting updates
+- [ ] Resources
+	- [ ] Upload project files
+	- [ ] Add project links
+### Iteration 6 additions
+- Resources
+	- [ ] Download a project resource
+	- [ ] Update a resource description
+	- [ ] Delete or replace resources
+- Comments
+	- [ ] View an update's comment
+	- [ ] Add a comment to a progress update
