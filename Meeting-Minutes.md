@@ -678,7 +678,7 @@ Date: 08-12-2026
 | Houda       | Y |
 | Victor      | Y |
 | Lilia       | Y |
-| Stakeholder | N |
+| Stakeholder | N/A |
 
 Note taker: Alex
 
