@@ -663,3 +663,52 @@ Notes:
 
 ### Action Items:
 - Everyone: Reminder to work on LLL goals
+
+# Dec 8 - All-Team
+Date: 08-12-2026
+| Name        | Attendance? |
+| --------    | -------- |
+| Amal        | Y |
+| Mia         | Y |
+| Quinton     | Y |
+| Alex        | Y |
+| Steven      | Y |
+| Pamela      | Y |
+| Manel       | Y |
+| Houda       | Y |
+| Victor      | Y |
+| Lilia       | Y |
+| Stakeholder | N |
+
+Note taker: Alex
+
+Notes:
+### AI Declarations
+- Amal has opened a PR that updates the AI declarations.
+- Everyone must review Amal's PR and update all of their associated files to match.
+
+### Pull Request Reviews
+- Review comments consisting solely of "LGTM" will no longer be accepted.
+- When approving without requesting changes, reviewers must explain why the PR looks good and why it can be approved as is.
+
+### User Story Ownership
+- A US must not be closed until there is proof that all of its work is done.
+- US owners must close their user stories before the iteration deadline.
+- US owners must create the tasks for their user stories before the iteration in which the US is to be completed begins.
+
+### Iteration 7 Planning
+- User story owners:
+    - US 23 (Mia's responsibility)
+    - US 45 (Alex's responsibility)
+    - US 31 (Steven's responsibility)
+- Team Nova:
+    - All improvements
+    - Deployment
+- Team 2:
+    - Bug tasks
+    - Testing tasks
+
+### Action Items:
+- Everyone: Review Amal's PR and update associated files for the AI declarations
+- US owners: Create the tasks for Iteration 7 user stories before the iteration starts
+- US owners: Close user stories, with proof of completion, before the deadline
