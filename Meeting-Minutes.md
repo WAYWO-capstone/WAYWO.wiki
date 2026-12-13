@@ -712,3 +712,38 @@ Notes:
 - Everyone: Review Amal's PR and update associated files for the AI declarations
 - US owners: Create the tasks for Iteration 7 user stories before the iteration starts
 - US owners: Close user stories, with proof of completion, before the deadline
+
+# Dec 13 - Stakeholder
+Date: 13-12-2026
+
+| **Name**    | **Attendance?** |
+| ----------- | --------------- |
+| Amal        | No              |
+| Mia         | Yes             |
+| Quinton     | Yes             |
+| Alex        | Yes             |
+| Steven      | Yes             |
+| Pamela      | No              |
+| Manel       | Yes             |
+| Houda       | Yes             |
+| Victor      | Yes             |
+| Lilia       | Yes             |
+| Stakeholder | Yes             |
+
+**Note taker:** Lilia
+
+**Notes:**
+
+PO reviewed and accepted the following user stories:
+
+- AT 5.29 – Accepted
+- AT 5.28 – Accepted
+- AT 5.30 – Accepted
+- AT 3.16 – Accepted
+- AT 3.21 – Accepted
+- AT 3.43 – Accepted
+- AT 4.22 – Accepted
+
+**Action items:**
+
+- PO did not request any changes or further action.
