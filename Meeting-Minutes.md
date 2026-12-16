@@ -768,9 +768,9 @@ Date: 15-12-2026
 **Note taker:** Manel
 
 **Notes:**
-- Alex, Mia and Manel are responsible for creating tasks for their assigned user stories (before Jan. 5th)
+- Alex, Mia and Lilia are responsible for creating tasks for their assigned user stories (before Jan. 5th)
 - Team Nova will mainly be responsible for improvements and team 2 will mainly be responsible for testing and bug fixing during next sprint
 
 **Action items:**
 
-- Alex and Manel: Creating tasks for their assigned used stories (Mia already created hers)
+- Alex and Lilia: Creating tasks for their assigned used stories (Mia already created hers)
