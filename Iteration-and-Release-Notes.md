@@ -8,7 +8,7 @@
 
 # Release 1
 ## Overall Summary 
-
+Release 1 (iterations 1 to 4) delivered the core of WAYWO: accounts, project management, progress updates with history, problems and solutions, and file uploads. The team completed 135 USP, an average velocity of 45 USP per iteration, despite losing a member and working through midterms. It also improved how the team works, with simpler branching, a PR template and CI checks.
 
 ## Iteration 1
 
@@ -358,3 +358,79 @@ At the next stakeholder meeting that reviews acceptance tests, someone (other th
 | Houda |For this iteration, I worked on setting up Playwright for E2E testing. I configured Playwright in the frontend, added the scripts needed to run the tests, and created two starter test files for the home page and login. I also wrote a setup guide in the README so the rest of the team can easily run the tests. All 4 tests passed, and I merged the work in PR #266. I also documented my learning of Playwright in issue #293 (LLL), including the resources I used and what I implemented. I also worked on the Figma prototype for usability testing. I was responsible for making the Create a Project and Create an Update for a Project flows clickable. Once I finished both flows, I shared the Figma links and a screen recording with the team so they could be used for the Maze usability test. Shared the Maze link with my family and friends. With the Nova team, I worked on the analysis of the usability testing results. |
 | Lilia | I refactored the account settings frontend by splitting the profile-editors file into smaller components. I created Figma flows for editing the bio, email, password, and profile photo. I also fixed prototype flows that started on the wrong screen or had buttons that didn’t respond and I set up the usability study in Maze and verified the flows before sharing it.|
 | Steven | I worked on the figma prototypes for two usability test flows: editing an update, and viewing my public profile. I implemented the filtering (by type) and sorting (by upload date) for project updates. I worked on a few improvements/bugs including the one for relative time stamping, and the login page rebranding. Reviewed two PRs, and recorded the middle third of the release demo video.|
+
+---
+
+# Release 2
+## Overall Summary 
+TBD
+
+## Iteration 5
+
+### Velocity and Contractor Estimate
+
+**Iteration Focus:**
+
+This iteration focused on files and media in the documenting epic: attaching media to updates, previewing a project before publishing, and editing or deleting uploaded media.
+
+**User Stories and Completion:**
+
+| Story ID | Name | Planned USP | Status | AT |
+|---|---|---|---|---|
+| [US 16](https://github.com/WAYWO-capstone/WAYWO/issues/129) | As a maker, I want to attach images and other media to an update so that I can visually document my progress. | 8 | Completed | Accepted |
+| [US 21](https://github.com/WAYWO-capstone/WAYWO/issues/180) | As a maker, I want to preview my project before publishing it so that I can verify that its information and resources are presented correctly. | 8 | Completed | Accepted |
+| [US 43](https://github.com/WAYWO-capstone/WAYWO/issues/351) | As a maker, I want to replace or delete media I have attached to an update so that my visual documentation stays accurate and I can remove images I no longer want to share. | 8 | Completed | Accepted |
+| **Total** | | **24** | | |
+
+**Project Velocity after Iteration 5:**
+
+| Metric | Value |
+|---|---|
+| Completed USP | 24 USP |
+| Velocity | 24 USP/iteration |
+
+**Deferred Work:**
+
+No tasks or user stories were pushed to the next iteration.
+
+**Additional Work:**
+
+- US 43 was added to the iteration on Nov 25 (after the iteration started). It combines the created US 43 and US 44, because replacing media means deleting the old file and uploading a new one, so US 44 is retired. Work on it started after the US 16 upload API was merged.
+- A non-urgent bug that was planned for the next iteration was fixed.
+
+**Contractor Estimation:**
+
+| Points | Stories | Count | Hours each | Subtotal |
+|---|---|---|---|---|
+| 8 | US 16, US 21, US 43 | 3 | 16 | 48 |
+| **Total** | | | | **48 hours** |
+ 
+Contractor Estimation = 48 Estimated Hours * $50 CAD/hour = **$2400 CAD**
+
+### Retrospective
+
+#### What Went Well?
+The team was on track to finish all planned work by the night before the deadline. PRs were reviewed quickly, which kept work moving. Even a non-urgent bug planned for the next iteration was fixed early.
+
+#### What Went Wrong?
+Tasks were split too late for one of the subteams, so most of the work happened in the second week. Follow-up work found in PR reviews (like PR #342) wasn't always recorded as a new task right away. It also wasn't clear which acceptance tests and tasks were still missing for a story.
+
+#### What Improvements Did/Will You Make?
+We will split stories into tasks at the start of the iteration and spread the work across both weeks. When a PR review finds new work, we will create the task right away and link it to the PR. We will also assign one spokesperson for each user story and its acceptance test. They keep the team lead informed, make sure the acceptance criteria are met with proof, and join the related PRs. In addition, to ensure a better flow, the team lead will list which user stories must be finished before each stakeholder meeting.
+
+### Individual Contributions
+
+| Person | Contribution |
+|---|---|
+| Amal | I did all tasks related to deployment. I updated the documentation in the wiki on testing and deployment to match what we are actually planning and already have implemented. I also completed my tasks related to end-to-end testing. I did the backend of allowing projects to be archived. I did the plan for the next iteration and created some workflows based on the feedback from iteration 4. I also reviewed PRs. |
+| Mia | This iteration, I implemented the frontend for archiving projects and displaying media in project updates, allowing users to view image and video attachments directly in the update timeline and access files. I also added backend support for generating short-lived signed URLs for displaying update attachments. Additionally, I reviewed PRs and acted as the spokesperson for US 16, ensuring all acceptance criteria were met, adding proof to the US and AT, and keeping track of and reporting progress. |
+| Quinton | Implemented media upload and delete APIs for updates. Reviewed PRs. |
+| Alex | This iteration, I implemented a part of the backend for processing update images in the background when a user uploads image media for updates. This takes care of removing metadata such as location information, and also converts the images to WebP before storing them in our R2 object storage buckets. Moreover, I implemented an improvement where a user can enable editing for an update title and body by clicking on the fields themselves. The same was implemented for the biography and email in the user profile. |
+| Pamela | For this iteration, I fully built the external links feature across the backend and frontend. On the backend, I added two new endpoints: one to retrieve the saved links for a project, and another that lets only a project owner add a link to their own project. With those, I added a database migration so those links are saved with the project. On the frontend, I connected the project's "Resources" section to both newly created endpoints. Users can open saved links directly from the project page; clicking one brings them to the link's web page. Project owners can also save a new link using the "Add link" form. I also made some updates to the UI of the "Files" section so project owners click "Add file" to reveal the upload area. Both actions have a "Cancel" button that closes the form or upload area. Finally, I updated the "Resources" header to show a single total resources count for both uploaded files and saved links.<br><br>In addition, I updated the landing page route so that when a guest visits the site's root URL, they're redirected to the Explore page, and signed-in users are redirected to the Home page. I also pointed the logo to the same route so clicking it follows the same behaviour, and added checks for both session states.<br><br>Finally, I added visibility explanations to the Drafts tab in the My Projects page and in the publish step, allowing the project owner to understand who can view their drafts and what changes when they publish. |
+| Lilia | This iteration, I built the project preview page, added the Preview button to the Create Project form, and wrote frontend tests. I also manually verified that the preview shows the latest edits, that users can return to editing with their changes intact, and that the project stays unpublished. |
+| Manel | This iteration, I wrote the end-to-end tests for logging in once and reusing that session, creating a project and saving it as a draft, autosaving, publishing, adding progress updates, and editing and deleting an update. I also reviewed teammates' PRs.<br><br>I was also the spokesperson for US 21, meaning that I was responsible for making sure that every acceptance criterion is met, that the proof is in the comments on both the US and its AT, and for telling the team lead about any concerns about how the US is progressing. |
+| Houda | This iteration, I set up the infrastructure for our end-to-end tests, building on what I learned in my LLL spike on Playwright test automation. I made the tests read the base URL from an environment variable, and I added a test database reset and seed so every run starts from the same clean data. I wrote reusable fixtures for users and projects, and I wrote E2E tests for signing up, logging in, and logging out. Finally, I added a link to the E2E README. |
+| Victor | |
+| Steven | This iteration, I worked on two bugs (discarding changes popup with no changes made; missing password validation on registration), one improvement (reworking the avatar dropdown menu), and the banner image upload for projects.<br><br>Reviewed 4 PRs, including one authored by Victor, who helped me polish and fix my banner image upload PR. |
+
+---
