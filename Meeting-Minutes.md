@@ -747,3 +747,30 @@ PO reviewed and accepted the following user stories:
 **Action items:**
 
 - PO did not request any changes or further action.
+
+# Dec 15 - All-team
+Date: 15-12-2026
+
+| **Name**    | **Attendance?** |
+| ----------- | --------------- |
+| Amal        | Yes              |
+| Mia         | Yes             |
+| Quinton     | Yes             |
+| Alex        | Yes             |
+| Steven      | No             |
+| Pamela      | Yes              |
+| Manel       | Yes             |
+| Houda       | Yes             |
+| Victor      | No             |
+| Lilia       | Yes             |
+| Stakeholder | Yes             |
+
+**Note taker:** Manel
+
+**Notes:**
+- Alex, Mia and Manel are responsible for creating tasks for their assigned user stories (before Jan. 5th)
+- Team Nova will mainly be responsible for improvements and team 2 will mainly be responsible for testing and bug fixing during next sprint
+
+**Action items:**
+
+- Alex and Manel: Creating tasks for their assigned used stories (Mia already created hers)
